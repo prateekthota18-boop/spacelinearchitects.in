@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     : { index: true, follow: true },
 };
 
-const introGuardScript = `(function(){try{var p=location.pathname;var r=matchMedia('(prefers-reduced-motion: reduce)').matches;var s=sessionStorage.getItem('spaceline_intro_seen')==='1';if(p!=='/'||r||s){document.documentElement.dataset.introSkip='1';document.documentElement.dataset.introState='done';}else{document.documentElement.dataset.introState='playing';}}catch(e){}})();`;
+const introGuardScript = `(function(){try{var p=location.pathname;var r=matchMedia('(prefers-reduced-motion: reduce)').matches;if(p!=='/'||r){document.documentElement.dataset.introSkip='1';document.documentElement.dataset.introState='done';}else{document.documentElement.dataset.introState='playing';}}catch(e){}})();`;
 
 export default function RootLayout({
   children,

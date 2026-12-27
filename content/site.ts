@@ -174,7 +174,7 @@ export const site = {
         description: "We understand your needs, budget and timeline.",
         image: {
           src: "/images/process/stage-01",
-          alt: "Stage 01: Rough pencil sketch on paper of the illustrative villa",
+          alt: "Stage 01: Overhead view of hands over a table with a rough graphite sketch of the illustrative house",
           widths: [640, 1024, 1152],
         },
       },
@@ -185,7 +185,7 @@ export const site = {
         description: "We measure and study the site and its surroundings.",
         image: {
           src: "/images/process/stage-02",
-          alt: "Stage 02: Empty site plot with boundary lines and measurements",
+          alt: "Stage 02: Empty plot inside perimeter walls with corner stakes, string lines, measuring tape, and a survey level on a tripod",
           widths: [640, 1024, 1152],
         },
       },
@@ -196,7 +196,7 @@ export const site = {
         description: "We explore layouts and the design direction.",
         image: {
           src: "/images/process/stage-03",
-          alt: "Stage 03: Concept massing model shown as simple white blocks",
+          alt: "Stage 03: Matte white scale massing model of the illustrative house on a wooden table",
           widths: [640, 1024, 1152],
         },
       },
@@ -207,7 +207,7 @@ export const site = {
         description: "We refine plans, materials and 3D views.",
         image: {
           src: "/images/process/stage-04",
-          alt: "Stage 04: Detailed 3D architectural view with travertine, louvers, and glass materials",
+          alt: "Stage 04: Printed 3D view of the illustrative house beside travertine stone, natural oak, and matte black metal samples",
           widths: [640, 1024, 1152],
         },
       },
@@ -219,7 +219,7 @@ export const site = {
           "We prepare detailed drawings for approval and construction.",
         image: {
           src: "/images/process/stage-05",
-          alt: "Stage 05: Technical architectural line drawing with dimension ticks",
+          alt: "Stage 05: Flat printed elevation and floor plan sheets with dimension lines alongside a drafting pen and steel ruler",
           widths: [640, 1024, 1152],
         },
       },
@@ -230,7 +230,7 @@ export const site = {
         description: "We coordinate the work on site through to completion.",
         image: {
           src: "/images/process/stage-06",
-          alt: "Stage 06: Completed contemporary villa photographed at dusk",
+          alt: "Stage 06: Finished contemporary house photographed at dusk with warm interior lights on and the front door open",
           widths: [640, 1024, 1152],
         },
       },

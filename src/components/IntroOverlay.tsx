@@ -3,8 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 import { site } from "@content/site";
 
-const STORAGE_KEY = "spaceline_intro_seen";
-
 interface Aperture {
   top: number;
   right: number;
@@ -13,14 +11,15 @@ interface Aperture {
 }
 
 /**
- * Full-screen cinematic architectural intro on first visit to `/`:
+ * Full-screen cinematic architectural intro on fresh document loads of `/`:
  * 1. Draws the exact geometric rectangular outline from the supplied logo (SVG stroke-draw).
  * 2. Reveals the original SPACELINE lettering and ARCHITECTS text inside it (zero redrawing).
  * 3. Shows a thin progress line synchronized to real hero image load readiness.
  * 4. Expands the geometric rectangle outward toward the viewport edges using a synchronized
  *    clip-path aperture so the real homepage hero emerges directly out of the logo frame.
- * 5. Never blocks navigation, never repeats on route changes, and skips instantly under
- *    prefers-reduced-motion or repeat session visits.
+ * 5. Plays on every fresh load/refresh/new tab of `/`, never replays on client-side
+ *    navigation back to `/`, never blocks navigation, and skips instantly under
+ *    prefers-reduced-motion.
  */
 export function IntroOverlay() {
   const frameRef = useRef<HTMLDivElement>(null);
@@ -34,7 +33,9 @@ export function IntroOverlay() {
   useEffect(() => {
     const html = document.documentElement;
 
-    // Only run on the home page, once per session, when motion is allowed
+    // Only run on a fresh document load of the home page when motion is allowed.
+    // Because IntroOverlay stays mounted in RootLayout, client-side navigations
+    // back to `/` do not re-run this effect and will not replay the intro.
     const skip =
       html.dataset.introSkip === "1" ||
       window.location.pathname !== "/" ||
@@ -44,18 +45,6 @@ export function IntroOverlay() {
       html.dataset.introState = "done";
       setPhase("done");
       return;
-    }
-
-    try {
-      if (window.sessionStorage.getItem(STORAGE_KEY) === "1") {
-        html.dataset.introSkip = "1";
-        html.dataset.introState = "done";
-        setPhase("done");
-        return;
-      }
-      window.sessionStorage.setItem(STORAGE_KEY, "1");
-    } catch {
-      // If storage is blocked, play safely once per mount
     }
 
     html.dataset.introState = "playing";
