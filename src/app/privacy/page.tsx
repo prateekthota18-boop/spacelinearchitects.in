@@ -47,9 +47,10 @@ export default function PrivacyPage() {
                 >
                   Contact page
                 </Link>{" "}
-                does not store or send your details to a backend server. When
-                you submit the form, your browser opens WhatsApp directly with
-                your message prefilled so you can review and send it to{" "}
+                does not store or send your details to a backend server. All
+                enquiry details are sent through WhatsApp directly from your
+                browser, with your message prefilled so you can review and send
+                it to{" "}
                 <a
                   href={site.contact.whatsapp.href}
                   target="_blank"

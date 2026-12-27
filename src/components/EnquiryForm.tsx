@@ -25,15 +25,12 @@ function buildWhatsAppUrl(data: {
   message: string;
 }): string {
   const lines = [
-    `Hello ${site.name},`,
-    "",
-    `Service: ${data.service}`,
+    "New website enquiry",
     `Name: ${data.name}`,
     `Phone: ${data.phone}`,
-    `Email: ${data.email}`,
-    "",
-    "Message:",
-    data.message,
+    ...(data.email ? [`Email: ${data.email}`] : []),
+    `Service: ${data.service}`,
+    ...(data.message ? [`Message: ${data.message}`] : []),
   ];
   return `${site.contact.whatsapp.baseUrl}?text=${encodeURIComponent(
     lines.join("\n")
@@ -264,14 +261,13 @@ export function EnquiryForm() {
             htmlFor="enquiry-email"
             className="block eyebrow text-[11px] text-[var(--brand-charcoal)]"
           >
-            Email <span aria-hidden="true">*</span>
+            Email
           </label>
           <input
             id="enquiry-email"
             name="email"
             type="email"
             autoComplete="email"
-            required
             maxLength={160}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
@@ -329,13 +325,12 @@ export function EnquiryForm() {
           htmlFor="enquiry-message"
           className="block eyebrow text-[11px] text-[var(--brand-charcoal)]"
         >
-          Message <span aria-hidden="true">*</span>
+          Message
         </label>
         <textarea
           id="enquiry-message"
           name="message"
           rows={5}
-          required
           maxLength={3000}
           value={message}
           onChange={(e) => setMessage(e.target.value)}

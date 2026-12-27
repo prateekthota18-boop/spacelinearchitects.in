@@ -94,9 +94,7 @@ export function validateEnquiry(input: Partial<EnquiryPayload>): {
     errors.name = "Name must be 100 characters or fewer.";
   }
 
-  if (!email) {
-    errors.email = "Please enter your email address.";
-  } else if (email.length > 160 || !EMAIL_RE.test(email)) {
+  if (email && (email.length > 160 || !EMAIL_RE.test(email))) {
     errors.email = "Please enter a valid email address.";
   }
 
@@ -111,10 +109,7 @@ export function validateEnquiry(input: Partial<EnquiryPayload>): {
     errors.service = "Please select a valid service.";
   }
 
-  if (message.length < 10) {
-    errors.message =
-      "Please share a brief message (at least 10 characters).";
-  } else if (message.length > 3000) {
+  if (message.length > 3000) {
     errors.message = "Message must be 3,000 characters or fewer.";
   }
 

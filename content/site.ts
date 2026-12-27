@@ -8,6 +8,10 @@ export const SITE_URL =
   process.env.SITE_URL?.replace(/\/+$/, "") ||
   "";
 
+const WHATSAPP_NUMBER = "919552895005"; // Country code + digits only, no "+". Swap here to test; restore client's number before building.
+const WHATSAPP_DEFAULT_MESSAGE =
+  "Hello Spaceline Architects, I would like to enquire about your services.";
+
 export const site = {
   name: "Spaceline Architects",
   shortName: "Spaceline",
@@ -48,11 +52,13 @@ export const site = {
       raw: "+919552515005",
     },
     whatsapp: {
+      number: WHATSAPP_NUMBER,
       display: "+91 95528 95005",
-      baseUrl: "https://wa.me/919552895005",
-      defaultMessage:
-        "Hello Spaceline Architects, I would like to enquire about your services.",
-      href: "https://wa.me/919552895005?text=Hello%20Spaceline%20Architects%2C%20I%20would%20like%20to%20enquire%20about%20your%20services.",
+      baseUrl: `https://wa.me/${WHATSAPP_NUMBER}`,
+      defaultMessage: WHATSAPP_DEFAULT_MESSAGE,
+      href: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+        WHATSAPP_DEFAULT_MESSAGE
+      )}`,
     },
     email: {
       display: "spacelinearchitects05@gmail.com",
