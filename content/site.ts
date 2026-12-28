@@ -24,7 +24,7 @@ export const site = {
   hero: {
     headline: "Designing Spaces, Defining Futures",
     supportingLine:
-      "Thoughtful architecture and interior design solutions that bring together aesthetics, functionality and comfort.",
+      "Thoughtful residential and commercial architecture and interior design in Pune, uniting aesthetics, functionality and comfort.",
     primaryCta: { label: "Explore Our Work", href: "/architecture" },
     secondaryCta: { label: "Contact Us", href: "/contact" },
     image: {
@@ -89,7 +89,7 @@ export const site = {
       number: "01",
       title: "Architecture",
       shortDescription:
-        "Thoughtful architectural planning and design grounded in proportion, daylight, and purpose.",
+        "Thoughtful residential and commercial architectural planning in Pune, grounded in proportion, daylight, and purpose.",
       href: "/architecture",
       imageLabel: "Architecture preview image",
       image: {
@@ -103,7 +103,7 @@ export const site = {
       number: "02",
       title: "Interiors",
       shortDescription:
-        "Calm, functional interior environments crafted around comfort, materials, and everyday use.",
+        "Calm residential and commercial interior design in Pune, shaped around comfort, materials, and everyday use.",
       href: "/interiors",
       imageLabel: "Interiors preview image",
       image: {
@@ -117,7 +117,7 @@ export const site = {
       number: "03",
       title: "Enterprises",
       shortDescription:
-        "Spaceline Enterprises supplies false ceiling products and other materials for built environments.",
+        "Spaceline Enterprises supplies false ceiling solutions and other architectural and interior materials in Pune.",
       href: "/enterprises",
       imageLabel: "Enterprises materials preview image",
       image: {
@@ -176,6 +176,7 @@ export const site = {
           src: "/images/process/stage-01",
           alt: "Stage 01: Overhead view of hands over a table with a rough graphite sketch of the illustrative house",
           widths: [640, 1024, 1152],
+          version: "2",
         },
       },
       {
@@ -187,6 +188,7 @@ export const site = {
           src: "/images/process/stage-02",
           alt: "Stage 02: Empty plot inside perimeter walls with corner stakes, string lines, measuring tape, and a survey level on a tripod",
           widths: [640, 1024, 1152],
+          version: "2",
         },
       },
       {
@@ -198,6 +200,7 @@ export const site = {
           src: "/images/process/stage-03",
           alt: "Stage 03: Matte white scale massing model of the illustrative house on a wooden table",
           widths: [640, 1024, 1152],
+          version: "2",
         },
       },
       {
@@ -209,6 +212,7 @@ export const site = {
           src: "/images/process/stage-04",
           alt: "Stage 04: Printed 3D view of the illustrative house beside travertine stone, natural oak, and matte black metal samples",
           widths: [640, 1024, 1152],
+          version: "2",
         },
       },
       {
@@ -221,6 +225,7 @@ export const site = {
           src: "/images/process/stage-05",
           alt: "Stage 05: Flat printed elevation and floor plan sheets with dimension lines alongside a drafting pen and steel ruler",
           widths: [640, 1024, 1152],
+          version: "2",
         },
       },
       {
@@ -232,6 +237,7 @@ export const site = {
           src: "/images/process/stage-06",
           alt: "Stage 06: Finished contemporary house photographed at dusk with warm interior lights on and the front door open",
           widths: [640, 1024, 1152],
+          version: "2",
         },
       },
     ],
@@ -249,9 +255,9 @@ export const site = {
   },
 
   seo: {
-    defaultTitle: "Architects in Pune | Spaceline Architects",
+    defaultTitle: "Architects & Interior Designers in Pune | Spaceline Architects",
     defaultDescription:
-      "Spaceline Architects is an architectural and interior design studio established in 2020 in Pune, Maharashtra, led by Ar. Pranay Ghule.",
+      "Spaceline Architects is an architecture and interior design studio in Pune, Maharashtra, established in 2020. Residential, commercial, and false ceiling solutions.",
   },
 } as const;
 

@@ -13,10 +13,10 @@ import { TestimonialsStrip } from "@/components/TestimonialsStrip";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Architects in Pune | Spaceline Architects",
+    absolute: "Architects & Interior Designers in Pune | Spaceline Architects",
   },
   description:
-    "Spaceline Architects is an architectural and interior design studio established in 2020 in Pune, Maharashtra. Thoughtful architecture, interiors, and material solutions.",
+    "Spaceline Architects is an architecture and interior design studio in Pune, Maharashtra, established in 2020. Residential, commercial, and false ceiling solutions.",
   alternates: { canonical: "/" },
 };
 
@@ -40,15 +40,16 @@ export default function HomePage() {
 
               <div className="lg:col-span-8 space-y-7 max-w-3xl">
                 <h2 className="text-[clamp(1.85rem,3.1vw,2.75rem)] font-light leading-[1.15] text-[var(--brand-charcoal)]">
-                  Architectural clarity grounded in proportion, usefulness, and
-                  quiet comfort.
+                  Architecture and interior design in Pune, grounded in
+                  proportion and quiet comfort.
                 </h2>
                 <p className="text-base sm:text-[17px] leading-[1.75] text-[var(--ink-muted)]">
                   Established in {site.established} in {site.city},{" "}
-                  {site.state}, {site.name} approaches every commission with
-                  restraint and care—bringing together architecture, interior
-                  design, and material solutions to turn ideas into meaningful
-                  spaces.
+                  {site.state}, {site.name} is a multidisciplinary architecture
+                  firm and interior design studio. We approach every commission
+                  with restraint and care—bringing together residential and
+                  commercial architecture, interiors, and material solutions to
+                  turn ideas into meaningful spaces.
                 </p>
                 <div className="pt-2 flex flex-wrap items-center gap-x-8 gap-y-3 text-xs font-bold uppercase tracking-[0.16em] text-[var(--brand-charcoal)]">
                   <Link
@@ -75,7 +76,7 @@ export default function HomePage() {
               <div className="space-y-3">
                 <p className="eyebrow text-[var(--ink-subtle)]">What We Do</p>
                 <h2 className="text-[clamp(1.9rem,3vw,2.6rem)] font-light text-[var(--brand-charcoal)]">
-                  Disciplines &amp; Services
+                  Architecture, Interiors &amp; Materials
                 </h2>
               </div>
               <p className="text-sm sm:text-base text-[var(--ink-muted)] max-w-md leading-relaxed">
@@ -301,11 +302,11 @@ export default function HomePage() {
                 Start a Conversation
               </p>
               <h2 className="text-[clamp(2rem,3.6vw,3.15rem)] font-light leading-[1.12] text-[var(--brand-charcoal)]">
-                Planning an architectural, interior, or material requirement?
+                Planning an architectural or interior project in {site.city}?
               </h2>
               <p className="text-base sm:text-[17px] text-[var(--ink-muted)] max-w-2xl mx-auto leading-[1.7]">
-                Reach out to discuss your site, vision, or enquiry directly with{" "}
-                {site.name} in {site.city}.
+                Discuss your residential, commercial, or material enquiry
+                directly with {site.name} in Mohammadwadi, NIBM, {site.city}.
               </p>
               <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <ButtonLink href="/contact" variant="primary" size="lg">

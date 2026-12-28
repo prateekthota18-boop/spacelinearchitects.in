@@ -10,12 +10,12 @@ export const metadata: Metadata = {
     absolute: "Spaceline Enterprises | False Ceiling & Materials in Pune",
   },
   description:
-    "Spaceline Enterprises offers false ceiling products and other architectural and interior materials in Pune. Enquire directly for details and specifications.",
+    "Spaceline Enterprises supplies false ceiling solutions and other architectural and interior materials in Pune. Enquire directly for product details and specifications.",
   alternates: { canonical: "/enterprises" },
   openGraph: {
     title: "Spaceline Enterprises | False Ceiling & Materials in Pune",
     description:
-      "False ceiling products and other materials in Pune by Spaceline Enterprises.",
+      "Spaceline Enterprises supplies false ceiling solutions and other architectural and interior materials in Pune. Enquire directly for product details and specifications.",
     url: "/enterprises",
   },
 };
@@ -33,7 +33,7 @@ export default function EnterprisesPage() {
       <PageHeader
         eyebrow="Materials & Supply"
         title="Spaceline Enterprises"
-        description="False ceiling products and other materials supporting architectural and interior projects. Browse categories below and enquire directly for specifications."
+        description="False ceiling solutions and other materials for architectural and interior projects in Pune. Browse categories below and enquire directly for specifications."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Enterprises" },
@@ -55,7 +55,7 @@ export default function EnterprisesPage() {
               Spaceline Enterprises
             </p>
             <h2 className="text-[clamp(1.75rem,3vw,2.5rem)] font-light text-[var(--brand-charcoal)]">
-              Need product details or material recommendations?
+              Need false ceiling solutions or material details?
             </h2>
             <p className="text-sm sm:text-base text-[var(--ink-muted)] leading-relaxed">
               Send an enquiry with your requirement and our team in {site.city}{" "}

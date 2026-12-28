@@ -167,7 +167,7 @@ export function EnquiryForm() {
       <div className="space-y-2 pb-6 border-b border-[var(--rule-hairline)]">
         <p className="eyebrow text-[var(--ink-subtle)]">Enquiry Form</p>
         <h2 className="text-2xl sm:text-3xl font-light text-[var(--brand-charcoal)]">
-          Tell us about your requirement
+          Tell us about your project
         </h2>
         <p className="text-sm text-[var(--ink-muted)]">
           Submitting opens WhatsApp with your enquiry details ready to send.

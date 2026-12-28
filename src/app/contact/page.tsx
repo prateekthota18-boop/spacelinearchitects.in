@@ -8,15 +8,15 @@ import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Contact | Spaceline Architects, Pune",
+    absolute: "Contact Spaceline Architects | Architects in Pune",
   },
   description:
-    "Contact Spaceline Architects in Mohammadwadi, NIBM, Pune. Enquire for architecture, interior design, or Spaceline Enterprises materials.",
+    "Contact Spaceline Architects in Mohammadwadi, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
   alternates: { canonical: "/contact" },
   openGraph: {
-    title: "Contact | Spaceline Architects, Pune",
+    title: "Contact Spaceline Architects | Architects in Pune",
     description:
-      "Contact Spaceline Architects in Mohammadwadi, NIBM, Pune.",
+      "Contact Spaceline Architects in Mohammadwadi, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
     url: "/contact",
   },
 };
@@ -32,8 +32,8 @@ export default function ContactPage() {
       />
       <PageHeader
         eyebrow="Contact"
-        title="Start a conversation."
-        description="Send an enquiry about architecture, interior design, or material requirements, or reach our studio directly in Pune."
+        title="Contact Spaceline Architects."
+        description="Enquire about residential or commercial architecture, interior design, or false ceiling materials at our studio in Mohammadwadi, NIBM, Pune."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Contact" },

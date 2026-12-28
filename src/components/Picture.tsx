@@ -20,11 +20,14 @@ export function Picture({
 }: PictureProps) {
   const sortedWidths = [...image.widths].sort((a, b) => a - b);
   const largest = sortedWidths[sortedWidths.length - 1] ?? 1024;
+  const versionSuffix = image.version
+    ? `?v=${encodeURIComponent(image.version)}`
+    : "";
   const avifSrcSet = sortedWidths
-    .map((w) => `${image.src}-${w}.avif ${w}w`)
+    .map((w) => `${image.src}-${w}.avif${versionSuffix} ${w}w`)
     .join(", ");
   const webpSrcSet = sortedWidths
-    .map((w) => `${image.src}-${w}.webp ${w}w`)
+    .map((w) => `${image.src}-${w}.webp${versionSuffix} ${w}w`)
     .join(", ");
 
   return (
@@ -32,7 +35,7 @@ export function Picture({
       <source type="image/avif" srcSet={avifSrcSet} sizes={sizes} />
       <source type="image/webp" srcSet={webpSrcSet} sizes={sizes} />
       <img
-        src={`${image.src}-${largest}.webp`}
+        src={`${image.src}-${largest}.webp${versionSuffix}`}
         alt={image.alt}
         loading={priority ? "eager" : "lazy"}
         decoding={priority ? "sync" : "async"}

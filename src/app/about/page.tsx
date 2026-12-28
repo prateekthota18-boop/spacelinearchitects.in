@@ -8,14 +8,16 @@ import { Reveal } from "@/components/Reveal";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "About Us | Ar. Pranay Ghule",
+  title: {
+    absolute: "About Spaceline Architects | Ar. Pranay Ghule, Pune",
+  },
   description:
-    "About Spaceline Architects, established in 2020 in Pune, Maharashtra, led by Founder & Principal Architect Ar. Pranay Ghule.",
+    "About Spaceline Architects, an architecture and interior design studio in Pune established in 2020 and led by Founder & Principal Architect Ar. Pranay Ghule.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About Us | Spaceline Architects",
+    title: "About Spaceline Architects | Ar. Pranay Ghule, Pune",
     description:
-      "About Spaceline Architects, established in 2020 in Pune, Maharashtra.",
+      "About Spaceline Architects, an architecture and interior design studio in Pune established in 2020 and led by Founder & Principal Architect Ar. Pranay Ghule.",
     url: "/about",
   },
 };
@@ -31,8 +33,8 @@ export default function AboutPage() {
       />
       <PageHeader
         eyebrow={`About — Est. ${site.established}`}
-        title="Thoughtful design guided by clarity and purpose."
-        description={`${site.name} is based in ${site.city}, ${site.state}, offering architecture, interior design, and material solutions.`}
+        title="An architecture and interior design studio in Pune."
+        description={`${site.name} is based in ${site.city}, ${site.state}, offering thoughtful architecture, interior design, and material solutions.`}
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "About" },
@@ -66,9 +68,10 @@ export default function AboutPage() {
                 <div className="space-y-4 text-base text-[var(--ink-muted)] leading-[1.78]">
                   <p>
                     Established in {site.established} in {site.city},{" "}
-                    {site.state}, {site.name} delivers architectural and
-                    interior design solutions alongside material offerings
-                    through Spaceline Enterprises.
+                    {site.state}, {site.name} is an architecture firm and
+                    interior design studio offering residential, commercial, and
+                    false ceiling material solutions through Spaceline
+                    Enterprises.
                   </p>
                   <p>
                     Our studio focuses on turning client ideas into meaningful,

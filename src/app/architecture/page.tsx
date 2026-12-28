@@ -8,14 +8,14 @@ import { Reveal } from "@/components/Reveal";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Architecture in Pune",
+  title: "Architecture Firm in Pune",
   description:
-    "Architectural planning and design services in Pune by Spaceline Architects. Thoughtful spaces shaped by aesthetics, functionality, and comfort.",
+    "Spaceline Architects is an architecture firm in Pune offering residential and commercial architectural planning shaped by aesthetics, functionality, and comfort.",
   alternates: { canonical: "/architecture" },
   openGraph: {
-    title: "Architecture in Pune | Spaceline Architects",
+    title: "Architecture Firm in Pune | Spaceline Architects",
     description:
-      "Architectural planning and design services in Pune by Spaceline Architects.",
+      "Spaceline Architects is an architecture firm in Pune offering residential and commercial architectural planning shaped by aesthetics, functionality, and comfort.",
     url: "/architecture",
   },
 };
@@ -31,8 +31,8 @@ export default function ArchitecturePage() {
       />
       <PageHeader
         eyebrow="Architecture"
-        title="Spaces shaped from first principles."
-        description="Thoughtful architectural planning and design grounded in proportion, daylight, and purposeful everyday use."
+        title="Architectural design shaped from first principles."
+        description="Residential and commercial architecture in Pune, grounded in proportion, daylight, and purposeful everyday use."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Architecture" },
@@ -57,21 +57,22 @@ export default function ArchitecturePage() {
           <Reveal>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 pt-10 border-t border-[var(--rule-hairline)]">
               <div className="lg:col-span-4 space-y-3">
-                <p className="eyebrow text-[var(--ink-subtle)]">Overview</p>
+                <h2 className="eyebrow text-[var(--ink-subtle)]">Overview</h2>
                 <span className="rule-accent" aria-hidden="true" />
               </div>
               <div className="lg:col-span-8 space-y-5 max-w-3xl text-base sm:text-[17px] leading-[1.78] text-[var(--ink-muted)]">
                 <p>
-                  At {site.name}, architectural design begins with how a space
-                  is experienced, moved through, and inhabited over time. Every
-                  commission balances clarity of form with practical site
+                  As an architecture firm in {site.city}, {site.name} begins
+                  every project with how a space is experienced, moved through,
+                  and inhabited over time. Our residential and commercial
+                  architects balance clarity of form with practical site
                   planning.
                 </p>
                 <p>
-                  From initial concept thinking to resolved spatial layouts, our
+                  From early concept design to resolved spatial layouts, our
                   approach brings together aesthetics, functionality, and
-                  comfort into cohesive built environments in {site.city} and
-                  beyond.
+                  comfort into cohesive built environments across {site.city}{" "}
+                  and Maharashtra.
                 </p>
               </div>
             </div>
@@ -89,7 +90,7 @@ export default function ArchitecturePage() {
                   Selected Work
                 </p>
                 <h2 className="text-[clamp(1.9rem,3vw,2.6rem)] font-light text-[var(--brand-charcoal)]">
-                  Architectural Projects
+                  Residential &amp; Commercial Projects
                 </h2>
               </div>
               <p className="text-xs uppercase tracking-[0.14em] text-[var(--ink-subtle)]">
@@ -145,7 +146,7 @@ export default function ArchitecturePage() {
           <div className="space-y-3 max-w-2xl">
             <p className="eyebrow text-[var(--ink-subtle)]">Enquiry</p>
             <h2 className="text-[clamp(1.75rem,3vw,2.5rem)] font-light text-[var(--brand-charcoal)]">
-              Discuss an architectural requirement with our studio.
+              Speak with our architects in {site.city}.
             </h2>
           </div>
           <ButtonLink

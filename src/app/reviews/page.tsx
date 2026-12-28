@@ -6,9 +6,11 @@ import { OverallRatingBlock } from "@/components/OverallRatingBlock";
 import { ButtonLink } from "@/components/Button";
 
 export const metadata: Metadata = {
-  title: "Client Reviews",
+  title: {
+    absolute: "Client Reviews | Spaceline Architects, Pune",
+  },
   description:
-    "Client reviews for Spaceline Architects, Pune. Reflections from clients across architecture and interior design projects.",
+    "Read Google reviews from clients who worked with Spaceline Architects in Pune across architecture and interior design projects.",
   alternates: { canonical: "/reviews" },
   robots: hasPublishedReviews
     ? { index: true, follow: true }
@@ -23,7 +25,7 @@ export default function ReviewsPage() {
       <PageHeader
         eyebrow="Testimonials"
         title="Client Reviews"
-        description="Feedback from clients who have worked with Spaceline Architects in Pune."
+        description="Google reviews from clients across architecture and interior design projects with Spaceline Architects in Pune."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Reviews" },
