@@ -89,6 +89,32 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 2b. Studio Highlights / By the Numbers — placeholder figures until verified */}
+      <section
+        aria-label="Studio highlights"
+        className="on-dark bg-[var(--brand-charcoal)] text-[var(--brand-white)] border-t border-[rgba(43,43,41,0.12)]"
+      >
+        <div className="container-arch py-12 sm:py-14 md:py-16">
+          <Reveal>
+            <dl className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-[var(--rule-inverse)] text-center">
+              {site.highlights.map((item) => (
+                <div
+                  key={item.label}
+                  className="py-7 first:pt-2 last:pb-2 sm:py-2 sm:px-6 lg:px-10 space-y-2.5"
+                >
+                  <dd className="text-[clamp(2.35rem,4.2vw,3.5rem)] font-normal tracking-[-0.025em] leading-none text-[var(--brand-white)] tabular-nums">
+                    {item.value}
+                  </dd>
+                  <dt className="eyebrow text-[11px] text-[var(--brand-tan)]">
+                    {item.label}
+                  </dt>
+                </div>
+              ))}
+            </dl>
+          </Reveal>
+        </div>
+      </section>
+
       {/* 3. Architecture / Interiors / Enterprise Previews */}
       <section className="bg-[var(--brand-beige)] border-y border-[var(--rule-hairline)] py-20 md:py-28">
         <div className="container-arch">

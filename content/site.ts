@@ -299,6 +299,16 @@ export const site = {
     ],
   } as const,
 
+  /**
+   * Studio Highlights / By the Numbers.
+   * Keep "[X]+" placeholders until verified figures are supplied by the client.
+   */
+  highlights: [
+    { value: "[X]+", label: "Years of Experience" },
+    { value: "[X]+", label: "Projects Completed" },
+    { value: "[X]+", label: "Happy Clients" },
+  ] as const,
+
   seo: {
     defaultTitle: "Architects & Interior Designers in Pune | Spaceline Architects",
     defaultDescription:
