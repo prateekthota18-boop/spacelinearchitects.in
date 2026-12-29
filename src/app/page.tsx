@@ -39,17 +39,14 @@ export default function HomePage() {
               </div>
 
               <div className="lg:col-span-8 space-y-7 max-w-3xl">
-                <h2 className="text-[clamp(1.85rem,3.1vw,2.75rem)] font-light leading-[1.15] text-[var(--brand-charcoal)]">
-                  Architecture and interior design in Pune, grounded in
-                  proportion and quiet comfort.
+                <h2 className="text-[clamp(1.95rem,3.2vw,2.85rem)] font-normal leading-[1.14] text-[var(--brand-charcoal)]">
+                  An architecture firm in Pune built around clear planning.
                 </h2>
-                <p className="text-base sm:text-[17px] leading-[1.75] text-[var(--ink-muted)]">
-                  Established in {site.established} in {site.city},{" "}
-                  {site.state}, {site.name} is a multidisciplinary architecture
-                  firm and interior design studio. We approach every commission
-                  with restraint and care—bringing together residential and
-                  commercial architecture, interiors, and material solutions to
-                  turn ideas into meaningful spaces.
+                <p className="text-base sm:text-[17.5px] leading-[1.75] text-[var(--ink-muted)] max-w-2xl">
+                  Working across residential and commercial commissions, we
+                  treat building layout and interior design as one continuous
+                  process—resolving proportion, natural light, and material
+                  choices together before work reaches site.
                 </p>
                 <div className="pt-2 flex flex-wrap items-center gap-x-8 gap-y-3 text-xs font-bold uppercase tracking-[0.16em] text-[var(--brand-charcoal)]">
                   <Link
@@ -58,9 +55,6 @@ export default function HomePage() {
                   >
                     Discover Our Studio <span aria-hidden="true">&rarr;</span>
                   </Link>
-                  <span className="text-[var(--ink-subtle)] font-normal tracking-[0.12em]">
-                    Est. {site.established} &middot; {site.city}
-                  </span>
                 </div>
               </div>
             </div>
@@ -84,7 +78,7 @@ export default function HomePage() {
                       sizes="(max-width: 640px) 100vw, 50vw"
                       hoverScale
                     />
-                    <span className="block text-xs text-[var(--ink-subtle)] tracking-[0.02em]">
+                    <span className="block text-[13px] text-[var(--ink-subtle)] tracking-[0.01em]">
                       {photo.caption}
                     </span>
                   </Link>
@@ -102,13 +96,13 @@ export default function HomePage() {
             <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 pb-10 border-b border-[var(--rule-hairline)]">
               <div className="space-y-3">
                 <p className="eyebrow text-[var(--ink-subtle)]">What We Do</p>
-                <h2 className="text-[clamp(1.9rem,3vw,2.6rem)] font-light text-[var(--brand-charcoal)]">
-                  Architecture, Interiors &amp; Materials
+                <h2 className="text-[clamp(2rem,3.1vw,2.75rem)] font-normal leading-[1.14] text-[var(--brand-charcoal)]">
+                  Architecture, Interiors &amp; Enterprises
                 </h2>
               </div>
-              <p className="text-sm sm:text-base text-[var(--ink-muted)] max-w-md leading-relaxed">
-                Three connected areas of practice supporting built spaces from
-                planning through interior detail and materials.
+              <p className="text-[15.5px] sm:text-base text-[var(--ink-muted)] max-w-md leading-[1.7]">
+                Three connected divisions supporting projects from architectural
+                planning through interior design services and material supply.
               </p>
             </div>
           </Reveal>
@@ -137,7 +131,7 @@ export default function HomePage() {
                     />
                   </div>
 
-                  <h3 className="text-2xl sm:text-[26px] font-light text-[var(--brand-charcoal)]">
+                  <h3 className="text-[24px] sm:text-[27px] font-normal tracking-[-0.015em] text-[var(--brand-charcoal)]">
                     <Link
                       href={service.href}
                       className="hover:opacity-75 transition-opacity"
@@ -146,7 +140,7 @@ export default function HomePage() {
                     </Link>
                   </h3>
 
-                  <p className="mt-3 text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-muted)] flex-1">
+                  <p className="mt-3 text-[15px] sm:text-[16px] leading-[1.72] text-[var(--ink-muted)] flex-1">
                     {service.shortDescription}
                   </p>
 
@@ -174,11 +168,15 @@ export default function HomePage() {
         <div className="container-arch">
           <Reveal>
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5 pb-10 border-b border-[var(--rule-hairline)]">
-              <div className="space-y-3">
+              <div className="space-y-3 max-w-lg">
                 <p className="eyebrow text-[var(--ink-subtle)]">Portfolio</p>
-                <h2 className="text-[clamp(1.9rem,3vw,2.6rem)] font-light text-[var(--brand-charcoal)]">
+                <h2 className="text-[clamp(2rem,3.1vw,2.75rem)] font-normal leading-[1.14] text-[var(--brand-charcoal)]">
                   Selected Projects
                 </h2>
+                <p className="text-[15.5px] sm:text-base text-[var(--ink-muted)] leading-[1.7]">
+                  Architectural and interior work across residential and
+                  commercial briefs in {site.city}.
+                </p>
               </div>
               <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
                 <Link
@@ -214,7 +212,7 @@ export default function HomePage() {
                   </Link>
                   <div className="mt-4 pt-3 border-t border-[var(--rule-hairline)] flex items-baseline justify-between gap-4">
                     <div>
-                      <h3 className="text-lg font-normal text-[var(--brand-charcoal)]">
+                      <h3 className="text-[19px] sm:text-[21px] font-normal tracking-[-0.01em] text-[var(--brand-charcoal)]">
                         <Link
                           href="/architecture"
                           className="hover:opacity-70 transition-opacity"
@@ -222,11 +220,11 @@ export default function HomePage() {
                           {proj1.title}
                         </Link>
                       </h3>
-                      <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
+                      <p className="text-[13px] text-[var(--ink-subtle)] mt-1">
                         {proj1.caption}
                       </p>
                     </div>
-                    <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
+                    <span className="eyebrow text-[11px] text-[var(--ink-subtle)] shrink-0">
                       {proj1.portfolioCategory ?? proj1.category}
                     </span>
                   </div>
@@ -248,7 +246,7 @@ export default function HomePage() {
                   </Link>
                   <div className="mt-4 pt-3 border-t border-[var(--rule-hairline)] flex items-baseline justify-between gap-4">
                     <div>
-                      <h3 className="text-lg font-normal text-[var(--brand-charcoal)]">
+                      <h3 className="text-[19px] sm:text-[21px] font-normal tracking-[-0.01em] text-[var(--brand-charcoal)]">
                         <Link
                           href="/architecture"
                           className="hover:opacity-70 transition-opacity"
@@ -256,11 +254,11 @@ export default function HomePage() {
                           {proj2.title}
                         </Link>
                       </h3>
-                      <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
+                      <p className="text-[13px] text-[var(--ink-subtle)] mt-1">
                         {proj2.caption}
                       </p>
                     </div>
-                    <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
+                    <span className="eyebrow text-[11px] text-[var(--ink-subtle)] shrink-0">
                       {proj2.portfolioCategory ?? proj2.category}
                     </span>
                   </div>
@@ -282,7 +280,7 @@ export default function HomePage() {
                   </Link>
                   <div className="mt-4 pt-3 border-t border-[var(--rule-hairline)] flex items-baseline justify-between gap-4">
                     <div>
-                      <h3 className="text-lg font-normal text-[var(--brand-charcoal)]">
+                      <h3 className="text-[19px] sm:text-[21px] font-normal tracking-[-0.01em] text-[var(--brand-charcoal)]">
                         <Link
                           href="/interiors"
                           className="hover:opacity-70 transition-opacity"
@@ -290,11 +288,11 @@ export default function HomePage() {
                           {proj3.title}
                         </Link>
                       </h3>
-                      <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
+                      <p className="text-[13px] text-[var(--ink-subtle)] mt-1">
                         {proj3.caption}
                       </p>
                     </div>
-                    <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
+                    <span className="eyebrow text-[11px] text-[var(--ink-subtle)] shrink-0">
                       {proj3.portfolioCategory ?? proj3.category}
                     </span>
                   </div>
@@ -316,7 +314,7 @@ export default function HomePage() {
                   </Link>
                   <div className="mt-4 pt-3 border-t border-[var(--rule-hairline)] flex items-baseline justify-between gap-4">
                     <div>
-                      <h3 className="text-lg font-normal text-[var(--brand-charcoal)]">
+                      <h3 className="text-[19px] sm:text-[21px] font-normal tracking-[-0.01em] text-[var(--brand-charcoal)]">
                         <Link
                           href="/interiors"
                           className="hover:opacity-70 transition-opacity"
@@ -324,11 +322,11 @@ export default function HomePage() {
                           {proj4.title}
                         </Link>
                       </h3>
-                      <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
+                      <p className="text-[13px] text-[var(--ink-subtle)] mt-1">
                         {proj4.caption}
                       </p>
                     </div>
-                    <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
+                    <span className="eyebrow text-[11px] text-[var(--ink-subtle)] shrink-0">
                       {proj4.portfolioCategory ?? proj4.category}
                     </span>
                   </div>
@@ -358,16 +356,18 @@ export default function HomePage() {
               <p className="eyebrow text-[var(--ink-subtle)]">
                 Start a Conversation
               </p>
-              <h2 className="text-[clamp(2rem,3.6vw,3.15rem)] font-light leading-[1.12] text-[var(--brand-charcoal)]">
-                Planning an architectural or interior project in {site.city}?
+              <h2 className="text-[clamp(2.05rem,3.7vw,3.2rem)] font-normal leading-[1.12] text-[var(--brand-charcoal)]">
+                Planning an architecture, interior, or material project in{" "}
+                {site.city}?
               </h2>
-              <p className="text-base sm:text-[17px] text-[var(--ink-muted)] max-w-2xl mx-auto leading-[1.7]">
-                Discuss your residential, commercial, or material enquiry
-                directly with {site.name} in Mohammadwadi, NIBM, {site.city}.
+              <p className="text-base sm:text-[17.5px] text-[var(--ink-muted)] max-w-2xl mx-auto leading-[1.72]">
+                Speak with our architects and interior designers in
+                Mohammadwadi, NIBM, {site.city} about residential, commercial,
+                or Spaceline Enterprises enquiries.
               </p>
               <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <ButtonLink href="/contact" variant="primary" size="lg">
-                  Contact Us <span aria-hidden="true">&rarr;</span>
+                  Enquire Now <span aria-hidden="true">&rarr;</span>
                 </ButtonLink>
                 <TrackedAnchor
                   href={site.contact.primaryPhone.href}

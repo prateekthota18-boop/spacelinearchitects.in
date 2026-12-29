@@ -34,7 +34,7 @@ export function TestimonialsStrip() {
             </p>
             <h2
               id="testimonials-heading"
-              className="text-[clamp(1.9rem,3vw,2.6rem)] font-light text-[var(--brand-charcoal)]"
+              className="text-[clamp(2rem,3.1vw,2.75rem)] font-normal leading-[1.14] text-[var(--brand-charcoal)]"
             >
               Client Reviews
             </h2>

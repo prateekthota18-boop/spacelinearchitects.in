@@ -111,17 +111,17 @@ export function HeroSection() {
       <div className="order-2 lg:order-1 bg-[var(--brand-white)] flex flex-col justify-center px-4 min-[360px]:px-5 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 pt-5 pb-8 sm:pt-7 sm:pb-10 lg:py-12">
         <div className="flex flex-col max-w-xl">
           <p className="hero-stagger hero-stagger-1 eyebrow text-[11px] text-[var(--ink-subtle)] mb-2.5 lg:mb-5">
-            Pune, India, Est. {site.established}
+            Pune, India
           </p>
 
           {/* Exact two lines broken after comma — clamped so neither line wraps down to 320px */}
-          <h1 className="hero-stagger hero-stagger-2 font-light tracking-[-0.025em] leading-[1.08] text-[var(--brand-charcoal)] text-[clamp(1.62rem,7.8vw,2.75rem)] lg:text-[clamp(2.2rem,3.6vw,4.1rem)]">
+          <h1 className="hero-stagger hero-stagger-2 font-normal tracking-[-0.028em] leading-[1.08] text-[var(--brand-charcoal)] text-[clamp(1.62rem,7.6vw,2.75rem)] lg:text-[clamp(2.35rem,3.65vw,4.15rem)]">
             <span className="block whitespace-nowrap">Designing Spaces,</span>
             <span className="block whitespace-nowrap">Defining Futures</span>
           </h1>
 
           {/* Supporting paragraph: after buttons on mobile, before buttons on desktop */}
-          <p className="hero-stagger hero-stagger-3 order-4 lg:order-3 mt-5 lg:mt-6 text-sm sm:text-base lg:text-[17px] leading-[1.68] text-[var(--ink-muted)] max-w-md">
+          <p className="hero-stagger hero-stagger-3 order-4 lg:order-3 mt-5 lg:mt-6 text-[15px] sm:text-base lg:text-[18px] leading-[1.7] text-[var(--ink-muted)] max-w-md">
             {site.hero.supportingLine}
           </p>
 

@@ -24,9 +24,9 @@ export const site = {
   hero: {
     headline: "Designing Spaces, Defining Futures",
     supportingLine:
-      "Thoughtful residential and commercial architecture and interior design in Pune, uniting aesthetics, functionality and comfort.",
+      "Residential and commercial architecture and interior design services in Pune—planned for daily use, daylight, and lasting comfort.",
     primaryCta: { label: "Explore Our Work", href: "/architecture" },
-    secondaryCta: { label: "Contact Us", href: "/contact" },
+    secondaryCta: { label: "Enquire Now", href: "/contact" },
     image: {
       src: "/images/hero-architecture",
       alt: "Contemporary travertine residence with matte charcoal steel louvers and courtyard water strip",
@@ -89,7 +89,7 @@ export const site = {
       number: "01",
       title: "Architecture",
       shortDescription:
-        "Thoughtful residential and commercial architectural planning in Pune, grounded in proportion, daylight, and purpose.",
+        "Residential architecture, villas and bungalows, commercial architecture, and architectural planning in Pune.",
       href: "/architecture",
       imageLabel: "Architecture preview image",
       image: {
@@ -103,7 +103,7 @@ export const site = {
       number: "02",
       title: "Interiors",
       shortDescription:
-        "Calm residential and commercial interior design in Pune, shaped around comfort, materials, and everyday use.",
+        "Residential interiors, living rooms, bedrooms, modular kitchens, turnkey interiors, and commercial spaces in Pune.",
       href: "/interiors",
       imageLabel: "Interiors preview image",
       image: {
@@ -117,7 +117,7 @@ export const site = {
       number: "03",
       title: "Enterprises",
       shortDescription:
-        "Spaceline Enterprises supplies false ceiling solutions and other architectural and interior materials in Pune.",
+        "False ceiling solutions and architectural or interior building materials supplied through Spaceline Enterprises in Pune.",
       href: "/enterprises",
       imageLabel: "Enterprises materials preview image",
       image: {

@@ -52,10 +52,10 @@ export function Header() {
                   href={item.href}
                   prefetch={false}
                   aria-current={active ? "page" : undefined}
-                  className={`relative py-2 text-[13px] font-normal tracking-[0.06em] uppercase transition-colors ${
+                  className={`relative py-2 text-[13px] tracking-[0.06em] uppercase transition-colors ${
                     active
                       ? "text-[var(--brand-charcoal)] font-bold"
-                      : "text-[rgba(43,43,41,0.74)] hover:text-[var(--brand-charcoal)]"
+                      : "text-[rgba(43,43,41,0.82)] font-normal hover:text-[var(--brand-charcoal)]"
                   }`}
                 >
                   {item.label}

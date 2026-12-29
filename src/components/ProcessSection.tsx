@@ -217,7 +217,7 @@ export function ProcessSection() {
             </p>
             <h2
               id="process-heading"
-              className="text-[clamp(1.9rem,3vw,2.6rem)] font-light text-[var(--brand-charcoal)]"
+              className="text-[clamp(2rem,3.1vw,2.75rem)] font-normal leading-[1.14] text-[var(--brand-charcoal)]"
             >
               {site.process.heading}
             </h2>
@@ -308,11 +308,11 @@ export function ProcessSection() {
                         />
                       </div>
                       <figcaption className="space-y-1.5">
-                        <h3 className="text-2xl sm:text-[26px] font-light text-[var(--brand-charcoal)]">
+                        <h3 className="text-[23px] sm:text-[26px] font-normal tracking-[-0.015em] text-[var(--brand-charcoal)]">
                           {stage.title}
                         </h3>
                         <p
-                          className={`text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-muted)] max-w-md ${
+                          className={`text-[15px] sm:text-[16px] leading-[1.72] text-[var(--ink-muted)] max-w-md ${
                             isLeft ? "lg:ml-auto" : ""
                           }`}
                         >

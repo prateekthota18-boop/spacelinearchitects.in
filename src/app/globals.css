@@ -22,8 +22,8 @@
   --surface-dark: var(--brand-charcoal);
 
   --ink-primary: var(--brand-charcoal);
-  --ink-muted: rgba(43, 43, 41, 0.72);
-  --ink-subtle: rgba(43, 43, 41, 0.58);
+  --ink-muted: rgba(43, 43, 41, 0.78);
+  --ink-subtle: rgba(43, 43, 41, 0.66);
   --ink-inverse: var(--brand-white);
   --ink-inverse-muted: rgba(233, 222, 213, 0.82);
 
