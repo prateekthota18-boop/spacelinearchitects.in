@@ -387,9 +387,9 @@ export default function HomePage() {
                 {site.city}?
               </h2>
               <p className="text-base sm:text-[17.5px] text-[var(--ink-muted)] max-w-2xl mx-auto leading-[1.72]">
-                Speak with our architects and interior designers in
-                Mohammadwadi, NIBM, {site.city} about residential, commercial,
-                or Spaceline Enterprises enquiries.
+                Speak with our architects and interior designers in Autadwadi
+                Handewadi, Nyati County, NIBM, {site.city} about residential,
+                commercial, or Spaceline Enterprises enquiries.
               </p>
               <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
                 <ButtonLink href="/contact" variant="primary" size="lg">

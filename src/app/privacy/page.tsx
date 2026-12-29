@@ -112,7 +112,7 @@ export default function PrivacyPage() {
                 .
               </p>
               <address className="not-italic text-sm pt-2 text-[var(--ink-subtle)]">
-                {site.name}, {site.contact.address.full}
+                {site.contact.address.full}
               </address>
             </div>
           </div>

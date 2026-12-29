@@ -46,11 +46,6 @@ export const site = {
       href: "tel:+919552895005",
       raw: "+919552895005",
     },
-    secondaryPhone: {
-      display: "+91 95525 15005",
-      href: "tel:+919552515005",
-      raw: "+919552515005",
-    },
     whatsapp: {
       number: WHATSAPP_NUMBER,
       display: "+91 95528 95005",
@@ -65,12 +60,13 @@ export const site = {
       href: "mailto:spacelinearchitects05@gmail.com",
     },
     address: {
-      line1: "Office No. 17 & 18, Ganraj Skydale, Sr. No. 4",
-      line2: "Near Delhi Public School, Mohammadwadi, NIBM",
-      line3: "Pune 411060",
-      full: "Office No. 17 & 18, Ganraj Skydale, Sr. No. 4, Near Delhi Public School, Mohammadwadi, NIBM, Pune 411060",
+      line1: "Office No. 17 & 18, Ganraj Skydale, Road",
+      line2: "Next to Delhi Public School, Autadwadi Handewadi",
+      line3: "Nyati County, NIBM, Pune, Maharashtra – 411060",
+      full: "SPACELINE ARCHITECTS, Office No. 17 & 18, Ganraj Skydale, Road, Next to Delhi Public School, Autadwadi Handewadi, Nyati County, NIBM, Pune, Maharashtra – 411060.",
+      // Replace with the verified Spaceline Architects Google Business Profile Maps link once provided.
       mapsDirectionsUrl:
-        "https://www.google.com/maps/search/?api=1&query=Office+No.+17+%26+18%2C+Ganraj+Skydale%2C+Sr.+No.+4%2C+Near+Delhi+Public+School%2C+Mohammadwadi%2C+NIBM%2C+Pune+411060",
+        "https://www.google.com/maps/search/?api=1&query=SPACELINE+ARCHITECTS%2C+Office+No.+17+%26+18%2C+Ganraj+Skydale%2C+Road%2C+Next+to+Delhi+Public+School%2C+Autadwadi+Handewadi%2C+Nyati+County%2C+NIBM%2C+Pune%2C+Maharashtra+411060",
     },
   },
 
@@ -300,13 +296,12 @@ export const site = {
   } as const,
 
   /**
-   * Studio Highlights / By the Numbers.
-   * Keep "[X]+" placeholders until verified figures are supplied by the client.
+   * Studio Highlights / By the Numbers — verified client figures.
    */
   highlights: [
-    { value: "[X]+", label: "Years of Experience" },
-    { value: "[X]+", label: "Projects Completed" },
-    { value: "[X]+", label: "Happy Clients" },
+    { value: "9+", label: "Years of Experience" },
+    { value: "100+", label: "Projects Completed" },
+    { value: "70+", label: "Happy Customers" },
   ] as const,
 
   seo: {

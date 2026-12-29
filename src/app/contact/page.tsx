@@ -11,12 +11,12 @@ export const metadata: Metadata = {
     absolute: "Contact Spaceline Architects | Architects in Pune",
   },
   description:
-    "Contact Spaceline Architects in Mohammadwadi, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
+    "Contact Spaceline Architects in Autadwadi Handewadi, Nyati County, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact Spaceline Architects | Architects in Pune",
     description:
-      "Contact Spaceline Architects in Mohammadwadi, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
+      "Contact Spaceline Architects in Autadwadi Handewadi, Nyati County, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
     url: "/contact",
   },
 };
@@ -33,7 +33,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="Contact Spaceline Architects."
-        description="Enquire about residential or commercial architecture, interior design, or false ceiling materials at our studio in Mohammadwadi, NIBM, Pune."
+        description="Enquire about residential or commercial architecture, interior design, or false ceiling materials at our studio in Autadwadi Handewadi, Nyati County, NIBM, Pune."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Contact" },
@@ -95,21 +95,6 @@ export default function ContactPage() {
 
                   <div>
                     <dt className="eyebrow text-[10px] text-[var(--ink-subtle)] mb-1">
-                      Second Phone
-                    </dt>
-                    <dd>
-                      <TrackedAnchor
-                        href={site.contact.secondaryPhone.href}
-                        method="phone"
-                        className="text-base text-[var(--brand-charcoal)] hover:opacity-70 transition-opacity"
-                      >
-                        {site.contact.secondaryPhone.display}
-                      </TrackedAnchor>
-                    </dd>
-                  </div>
-
-                  <div>
-                    <dt className="eyebrow text-[10px] text-[var(--ink-subtle)] mb-1">
                       Email
                     </dt>
                     <dd>
@@ -145,11 +130,12 @@ export default function ContactPage() {
                   Location
                 </p>
                 <h3 className="text-xl font-light text-[var(--brand-charcoal)]">
-                  Mohammadwadi, NIBM, {site.city}
+                  Nyati County, NIBM, {site.city}
                 </h3>
                 <p className="text-sm leading-relaxed text-[var(--brand-charcoal)] opacity-85">
-                  Near Delhi Public School, Ganraj Skydale, Sr. No. 4, Pune
-                  411060.
+                  Office No. 17 &amp; 18, Ganraj Skydale, Road, Next to Delhi
+                  Public School, Autadwadi Handewadi, Nyati County, NIBM, Pune,
+                  Maharashtra &ndash; 411060.
                 </p>
                 <div className="pt-2">
                   <a

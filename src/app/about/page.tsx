@@ -12,12 +12,12 @@ export const metadata: Metadata = {
     absolute: "About Spaceline Architects | Ar. Pranay Ghule, Pune",
   },
   description:
-    "About Spaceline Architects, an architecture and interior design studio in Mohammadwadi, NIBM, Pune established in 2020 and led by Ar. Pranay Popatrao Ghule.",
+    "About Spaceline Architects, an architecture and interior design studio in Autadwadi Handewadi, Nyati County, NIBM, Pune established in 2020 and led by Ar. Pranay Popatrao Ghule.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About Spaceline Architects | Ar. Pranay Ghule, Pune",
     description:
-      "About Spaceline Architects, an architecture and interior design studio in Mohammadwadi, NIBM, Pune established in 2020 and led by Ar. Pranay Popatrao Ghule.",
+      "About Spaceline Architects, an architecture and interior design studio in Autadwadi Handewadi, Nyati County, NIBM, Pune established in 2020 and led by Ar. Pranay Popatrao Ghule.",
     url: "/about",
   },
 };
@@ -119,8 +119,8 @@ export default function AboutPage() {
                 <span className="rule-accent" aria-hidden="true" />
                 <div className="space-y-4 text-base leading-[1.8] text-[var(--ink-muted)]">
                   <p>
-                    Founded in {site.established} in Mohammadwadi, NIBM,{" "}
-                    {site.city}, {site.name} handles residential and commercial
+                    Founded in {site.established} in Autadwadi Handewadi, Nyati
+                    County, NIBM, {site.city}, {site.name} handles residential and commercial
                     work from early architectural planning through finished
                     interiors.
                   </p>

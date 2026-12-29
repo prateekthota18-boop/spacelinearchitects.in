@@ -31,16 +31,10 @@ export function getStudioJsonLd(): Record<string, unknown> {
         contactType: "customer service",
         areaServed: "IN",
       },
-      {
-        "@type": "ContactPoint",
-        telephone: site.contact.secondaryPhone.raw,
-        contactType: "customer service",
-        areaServed: "IN",
-      },
     ],
     address: {
       "@type": "PostalAddress",
-      streetAddress: `${site.contact.address.line1}, ${site.contact.address.line2}`,
+      streetAddress: `${site.contact.address.line1}, ${site.contact.address.line2}, Nyati County, NIBM`,
       addressLocality: "Pune",
       addressRegion: "Maharashtra",
       postalCode: "411060",

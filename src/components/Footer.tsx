@@ -73,18 +73,6 @@ export function Footer() {
               </li>
               <li>
                 <span className="block text-[11px] uppercase tracking-[0.14em] text-[rgba(220,194,156,0.85)] mb-0.5">
-                  Phone
-                </span>
-                <TrackedAnchor
-                  href={site.contact.secondaryPhone.href}
-                  method="phone"
-                  className="text-[var(--brand-white)] hover:text-[var(--brand-tan)] transition-colors"
-                >
-                  {site.contact.secondaryPhone.display}
-                </TrackedAnchor>
-              </li>
-              <li>
-                <span className="block text-[11px] uppercase tracking-[0.14em] text-[rgba(220,194,156,0.85)] mb-0.5">
                   Email
                 </span>
                 <a
