@@ -153,12 +153,22 @@ export default function HomePage() {
                   Selected Projects
                 </h2>
               </div>
-              <Link
-                href="/architecture"
-                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.15em] text-[var(--brand-charcoal)] border-b border-[var(--brand-charcoal)] pb-1 self-start sm:self-auto hover:opacity-70 transition-opacity"
-              >
-                View Architecture <span aria-hidden="true">&rarr;</span>
-              </Link>
+              <div className="flex flex-wrap items-center gap-x-7 gap-y-3">
+                <Link
+                  href="/architecture"
+                  className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.15em] text-[var(--brand-charcoal)] border-b border-[var(--brand-charcoal)] pb-1 hover:opacity-70 transition-opacity"
+                >
+                  Explore Architecture Projects{" "}
+                  <span aria-hidden="true">&rarr;</span>
+                </Link>
+                <Link
+                  href="/interiors"
+                  className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.15em] text-[var(--brand-charcoal)] border-b border-[var(--brand-charcoal)] pb-1 hover:opacity-70 transition-opacity"
+                >
+                  Explore Interior Projects{" "}
+                  <span aria-hidden="true">&rarr;</span>
+                </Link>
+              </div>
             </div>
           </Reveal>
 
@@ -178,14 +188,19 @@ export default function HomePage() {
                   <div className="mt-4 pt-3 border-t border-[var(--rule-hairline)] flex items-baseline justify-between gap-4">
                     <div>
                       <h3 className="text-lg font-normal text-[var(--brand-charcoal)]">
-                        {proj1.title}
+                        <Link
+                          href="/architecture"
+                          className="hover:opacity-70 transition-opacity"
+                        >
+                          {proj1.title}
+                        </Link>
                       </h3>
                       <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
                         {proj1.caption}
                       </p>
                     </div>
                     <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
-                      {proj1.category}
+                      {proj1.portfolioCategory ?? proj1.category}
                     </span>
                   </div>
                 </article>
@@ -207,14 +222,19 @@ export default function HomePage() {
                   <div className="mt-4 pt-3 border-t border-[var(--rule-hairline)] flex items-baseline justify-between gap-4">
                     <div>
                       <h3 className="text-lg font-normal text-[var(--brand-charcoal)]">
-                        {proj2.title}
+                        <Link
+                          href="/architecture"
+                          className="hover:opacity-70 transition-opacity"
+                        >
+                          {proj2.title}
+                        </Link>
                       </h3>
                       <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
                         {proj2.caption}
                       </p>
                     </div>
                     <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
-                      {proj2.category}
+                      {proj2.portfolioCategory ?? proj2.category}
                     </span>
                   </div>
                 </article>
@@ -236,14 +256,19 @@ export default function HomePage() {
                   <div className="mt-4 pt-3 border-t border-[var(--rule-hairline)] flex items-baseline justify-between gap-4">
                     <div>
                       <h3 className="text-lg font-normal text-[var(--brand-charcoal)]">
-                        {proj3.title}
+                        <Link
+                          href="/interiors"
+                          className="hover:opacity-70 transition-opacity"
+                        >
+                          {proj3.title}
+                        </Link>
                       </h3>
                       <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
                         {proj3.caption}
                       </p>
                     </div>
                     <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
-                      {proj3.category}
+                      {proj3.portfolioCategory ?? proj3.category}
                     </span>
                   </div>
                 </article>
@@ -265,14 +290,19 @@ export default function HomePage() {
                   <div className="mt-4 pt-3 border-t border-[var(--rule-hairline)] flex items-baseline justify-between gap-4">
                     <div>
                       <h3 className="text-lg font-normal text-[var(--brand-charcoal)]">
-                        {proj4.title}
+                        <Link
+                          href="/interiors"
+                          className="hover:opacity-70 transition-opacity"
+                        >
+                          {proj4.title}
+                        </Link>
                       </h3>
                       <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
                         {proj4.caption}
                       </p>
                     </div>
                     <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
-                      {proj4.category}
+                      {proj4.portfolioCategory ?? proj4.category}
                     </span>
                   </div>
                 </article>

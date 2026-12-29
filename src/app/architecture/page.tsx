@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import { site } from "@content/site";
-import { architectureProjects } from "@content/projects";
+import {
+  architectureProjects,
+  ARCHITECTURE_CATEGORY_ORDER,
+} from "@content/projects";
 import { PageHeader } from "@/components/PageHeader";
 import { ImageSlot } from "@/components/ImageSlot";
+import { PortfolioGrid } from "@/components/PortfolioGrid";
 import { ButtonLink } from "@/components/Button";
 import { Reveal } from "@/components/Reveal";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
@@ -80,11 +84,11 @@ export default function ArchitecturePage() {
         </div>
       </section>
 
-      {/* Editorial Project Grid */}
+      {/* Category-Based Project Portfolio */}
       <section className="bg-[var(--brand-beige)] border-y border-[var(--rule-hairline)] py-20 md:py-28">
-        <div className="container-arch">
+        <div className="container-arch space-y-12">
           <Reveal>
-            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 pb-10 border-b border-[var(--rule-hairline)]">
+            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
               <div className="space-y-2">
                 <p className="eyebrow text-[var(--ink-subtle)]">
                   Selected Work
@@ -99,44 +103,11 @@ export default function ArchitecturePage() {
             </div>
           </Reveal>
 
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-12 gap-y-12 md:gap-x-8 lg:gap-x-10 items-start">
-            {architectureProjects.map((project, index) => {
-              const span =
-                index === 0 || index === 3 ? "md:col-span-7" : "md:col-span-5";
-              const offset = index === 1 ? "md:mt-16" : "";
-
-              return (
-                <Reveal
-                  key={project.id}
-                  className={`${span} ${offset}`}
-                  delayMs={index * 60}
-                >
-                  <article className="group">
-                    <ImageSlot
-                      label={project.placeholderLabel}
-                      aspect={project.aspect}
-                      tone={index % 2 === 0 ? "charcoal" : "tan"}
-                      image={project.image}
-                      hoverScale
-                    />
-                    <div className="mt-4 pt-3 border-t border-[rgba(43,43,41,0.18)] flex items-baseline justify-between gap-4">
-                      <div>
-                        <h3 className="text-xl font-normal text-[var(--brand-charcoal)]">
-                          {project.title}
-                        </h3>
-                        <p className="text-xs text-[var(--ink-subtle)] mt-0.5">
-                          {project.caption}
-                        </p>
-                      </div>
-                      <span className="eyebrow text-[10px] text-[var(--ink-subtle)] shrink-0">
-                        {project.category}
-                      </span>
-                    </div>
-                  </article>
-                </Reveal>
-              );
-            })}
-          </div>
+          <PortfolioGrid
+            projects={architectureProjects}
+            categoryOrder={ARCHITECTURE_CATEGORY_ORDER}
+            ariaLabel="Architecture project categories"
+          />
         </div>
       </section>
 

@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import { site } from "@content/site";
-import { interiorsProjects } from "@content/projects";
+import {
+  interiorsProjects,
+  INTERIORS_CATEGORY_ORDER,
+} from "@content/projects";
 import { PageHeader } from "@/components/PageHeader";
-import { ImageSlot } from "@/components/ImageSlot";
+import { PortfolioGrid } from "@/components/PortfolioGrid";
 import { ButtonLink } from "@/components/Button";
 import { Reveal } from "@/components/Reveal";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
@@ -70,68 +73,30 @@ export default function InteriorsPage() {
         </div>
       </section>
 
-      {/* Large Asymmetric Alternating Image Compositions */}
+      {/* Category-Based Project Portfolio */}
       <section className="bg-[var(--brand-white)] py-16 md:py-24">
-        <div className="container-arch divide-y divide-[var(--rule-hairline)]">
-          {interiorsProjects.map((project, index) => {
-            const reversed = index % 2 === 1;
-            const num = String(index + 1).padStart(2, "0");
+        <div className="container-arch space-y-12">
+          <Reveal>
+            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+              <div className="space-y-2">
+                <p className="eyebrow text-[var(--ink-subtle)]">
+                  Selected Work
+                </p>
+                <h2 className="text-[clamp(1.9rem,3vw,2.6rem)] font-light text-[var(--brand-charcoal)]">
+                  Interior Projects
+                </h2>
+              </div>
+              <p className="text-xs uppercase tracking-[0.14em] text-[var(--ink-subtle)]">
+                Project details on request
+              </p>
+            </div>
+          </Reveal>
 
-            return (
-              <Reveal key={project.id}>
-                <article
-                  className={`grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center ${
-                    index === 0 ? "pb-16 md:pb-24" : "py-16 md:py-24"
-                  }`}
-                >
-                  <div
-                    className={`lg:col-span-7 ${
-                      reversed ? "lg:order-2" : "lg:order-1"
-                    }`}
-                  >
-                    <ImageSlot
-                      label={project.placeholderLabel}
-                      aspect={index % 2 === 0 ? "16/10" : "4/3"}
-                      tone={index % 2 === 0 ? "beige" : "tan"}
-                      image={project.image}
-                    />
-                  </div>
-
-                  <div
-                    className={`lg:col-span-5 space-y-5 ${
-                      reversed ? "lg:order-1" : "lg:order-2"
-                    }`}
-                  >
-                    <span className="eyebrow text-[var(--ink-subtle)]">
-                      {num}
-                    </span>
-                    <h2 className="text-[clamp(1.75rem,2.6vw,2.35rem)] font-light text-[var(--brand-charcoal)]">
-                      {project.title}
-                    </h2>
-                    <span className="rule-accent" aria-hidden="true" />
-                    <dl className="pt-2 space-y-3 text-sm">
-                      <div className="flex items-baseline justify-between gap-4 border-b border-[var(--rule-hairline)] pb-2.5">
-                        <dt className="eyebrow text-[10px] text-[var(--ink-subtle)]">
-                          Discipline
-                        </dt>
-                        <dd className="text-[var(--brand-charcoal)]">
-                          {project.discipline}
-                        </dd>
-                      </div>
-                      <div className="flex items-baseline justify-between gap-4 border-b border-[var(--rule-hairline)] pb-2.5">
-                        <dt className="eyebrow text-[10px] text-[var(--ink-subtle)]">
-                          Information
-                        </dt>
-                        <dd className="text-[var(--ink-muted)]">
-                          {project.caption}
-                        </dd>
-                      </div>
-                    </dl>
-                  </div>
-                </article>
-              </Reveal>
-            );
-          })}
+          <PortfolioGrid
+            projects={interiorsProjects}
+            categoryOrder={INTERIORS_CATEGORY_ORDER}
+            ariaLabel="Interior project categories"
+          />
         </div>
       </section>
 

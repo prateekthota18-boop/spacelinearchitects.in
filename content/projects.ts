@@ -19,11 +19,36 @@ export interface SlotImageData {
   version?: string;
 }
 
+export const ARCHITECTURE_CATEGORY_ORDER = [
+  "Villas",
+  "Bungalows",
+  "Residential",
+  "Commercial",
+  "Renovation & Remodelling",
+] as const;
+
+export const INTERIORS_CATEGORY_ORDER = [
+  "Living Rooms",
+  "Bedrooms",
+  "Kitchens",
+  "Dining Areas",
+  "Full Home Interiors",
+  "Turnkey Interiors",
+  "Commercial Interiors",
+  "Renovation & Remodelling",
+] as const;
+
+export type ArchitectureCategory = (typeof ARCHITECTURE_CATEGORY_ORDER)[number];
+export type InteriorsCategory = (typeof INTERIORS_CATEGORY_ORDER)[number];
+export type PortfolioCategory = ArchitectureCategory | InteriorsCategory;
+
 export interface ProjectEntry {
   id: string;
   discipline: "Architecture" | "Interiors";
   title: string;
   category: string;
+  /** Optional specific portfolio filter category. Leave undefined when unverified/uncategorized. */
+  portfolioCategory?: PortfolioCategory;
   caption: string;
   aspect: "4/3" | "4/5" | "16/10" | "3/2" | "1/1";
   placeholderLabel: string;
@@ -37,6 +62,7 @@ export const projects: ProjectEntry[] = [
     discipline: "Architecture",
     title: "Residential project",
     category: "Architecture",
+    portfolioCategory: "Residential",
     caption: "Details on request",
     aspect: "4/5",
     placeholderLabel: "Architecture project image",
@@ -67,6 +93,7 @@ export const projects: ProjectEntry[] = [
     discipline: "Architecture",
     title: "Commercial project",
     category: "Architecture",
+    portfolioCategory: "Commercial",
     caption: "Details on request",
     aspect: "4/3",
     placeholderLabel: "Architecture project image",
@@ -85,6 +112,7 @@ export const projects: ProjectEntry[] = [
     discipline: "Interiors",
     title: "Interior project",
     category: "Interiors",
+    portfolioCategory: "Living Rooms",
     caption: "Details on request",
     aspect: "4/3",
     placeholderLabel: "Interior project image",
@@ -100,6 +128,7 @@ export const projects: ProjectEntry[] = [
     discipline: "Interiors",
     title: "Residential interior",
     category: "Interiors",
+    portfolioCategory: "Bedrooms",
     caption: "Details on request",
     aspect: "4/5",
     placeholderLabel: "Interior project image",
