@@ -53,16 +53,43 @@ export default function HomePage() {
                 </p>
                 <div className="pt-2 flex flex-wrap items-center gap-x-8 gap-y-3 text-xs font-bold uppercase tracking-[0.16em] text-[var(--brand-charcoal)]">
                   <Link
-                    href="/about"
+                    href="/about#inside-our-studio"
                     className="inline-flex items-center gap-2 border-b border-[var(--brand-charcoal)] pb-1 hover:opacity-70 transition-opacity"
                   >
-                    About the Studio <span aria-hidden="true">&rarr;</span>
+                    Discover Our Studio <span aria-hidden="true">&rarr;</span>
                   </Link>
                   <span className="text-[var(--ink-subtle)] font-normal tracking-[0.12em]">
                     Est. {site.established} &middot; {site.city}
                   </span>
                 </div>
               </div>
+            </div>
+          </Reveal>
+
+          {/* Subtle real studio preview — two authentic Pune office photographs */}
+          <Reveal delayMs={80}>
+            <div className="mt-14 md:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8">
+              {[site.studioPhotos.items[1], site.studioPhotos.items[3]].map(
+                (photo) => (
+                  <Link
+                    key={photo.id}
+                    href="/about#inside-our-studio"
+                    className="group block space-y-2.5"
+                  >
+                    <ImageSlot
+                      label={photo.caption}
+                      aspect="3/2"
+                      tone="beige"
+                      image={photo.image}
+                      sizes="(max-width: 640px) 100vw, 50vw"
+                      hoverScale
+                    />
+                    <span className="block text-xs text-[var(--ink-subtle)] tracking-[0.02em]">
+                      {photo.caption}
+                    </span>
+                  </Link>
+                )
+              )}
             </div>
           </Reveal>
         </div>

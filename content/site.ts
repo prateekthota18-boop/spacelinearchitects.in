@@ -254,6 +254,51 @@ export const site = {
     blueprint: "/brand/spaceline-blueprint-linework.webp",
   },
 
+  studioPhotos: {
+    eyebrow: "Pune Office",
+    heading: "Inside Our Studio",
+    description:
+      "A space where ideas take shape, creativity meets technical expertise, and thoughtful design becomes reality.",
+    items: [
+      {
+        id: "dsc6977",
+        caption: "Office signage and inauguration",
+        image: {
+          src: "/images/studio/spaceline-office-signage-inauguration-dsc6977",
+          alt: "Spaceline Architects office exterior signage and inauguration celebration at the Pune studio",
+          widths: [640, 1024, 1600, 1920],
+        },
+      },
+      {
+        id: "dsc6333",
+        caption: "Studio cabin and workspace",
+        image: {
+          src: "/images/studio/spaceline-studio-cabin-overview-dsc6333",
+          alt: "Wide view of the Spaceline Architects office cabin with a marble desk, seating, display screen, and illuminated wall niches",
+          widths: [640, 1024, 1600, 1920],
+        },
+      },
+      {
+        id: "dsc6306",
+        caption: "Workspace with illuminated display niches",
+        image: {
+          src: "/images/studio/spaceline-studio-workspace-niches-dsc6306",
+          alt: "Spaceline Architects workspace wall featuring warm illuminated display niches and cabinetry",
+          widths: [640, 1024, 1600, 1920],
+        },
+      },
+      {
+        id: "dsc6326",
+        caption: "Waiting area and studio brand wall",
+        image: {
+          src: "/images/studio/spaceline-studio-waiting-area-dsc6326",
+          alt: "Spaceline Architects studio waiting area with seating, a building scale model, and the studio wall logo",
+          widths: [640, 1024, 1600, 1920],
+        },
+      },
+    ],
+  } as const,
+
   seo: {
     defaultTitle: "Architects & Interior Designers in Pune | Spaceline Architects",
     defaultDescription:
