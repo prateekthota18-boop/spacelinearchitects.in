@@ -21,9 +21,16 @@ export function WhatsAppFab() {
       return;
     }
 
+    const headerHeight =
+      Number.parseFloat(
+        getComputedStyle(document.documentElement).getPropertyValue(
+          "--header-height"
+        )
+      ) || 68;
+
     const checkInitial = () => {
       const rect = hero.getBoundingClientRect();
-      setVisible(rect.bottom <= 80);
+      setVisible(rect.bottom <= headerHeight);
     };
     checkInitial();
 
@@ -38,7 +45,7 @@ export function WhatsAppFab() {
           setVisible(!entry.isIntersecting);
         }
       },
-      { threshold: 0.08, rootMargin: "-72px 0px 0px 0px" }
+      { threshold: 0.08, rootMargin: `-${headerHeight}px 0px 0px 0px` }
     );
 
     observer.observe(hero);

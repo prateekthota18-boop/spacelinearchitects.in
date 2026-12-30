@@ -3,13 +3,14 @@ import Link from "next/link";
 import { site } from "@content/site";
 import { PageHeader } from "@/components/PageHeader";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy",
   description:
     "Plain-language privacy and tracking notice for Spaceline Architects website enquiries and optional analytics.",
-  alternates: { canonical: "/privacy" },
-};
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (

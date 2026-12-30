@@ -32,8 +32,14 @@
   --rule-tan: rgba(220, 194, 156, 0.55);
   --rule-inverse: rgba(233, 222, 213, 0.22);
 
-  --header-height: 72px;
+  --header-height: 68px;
   --container-max: 1360px;
+}
+
+@media (min-width: 769px) {
+  :root {
+    --header-height: 72px;
+  }
 }
 
 @media (min-width: 1024px) {
@@ -47,6 +53,7 @@
     background-color: var(--surface-main);
     color: var(--ink-primary);
     font-family: var(--font-lato), "Lato", Arial, sans-serif;
+    scroll-padding-top: var(--header-height);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -223,10 +230,9 @@
   }
 
   .intro-expand-frame {
-    transition: top 1000ms cubic-bezier(0.65, 0, 0.15, 1),
-      right 1000ms cubic-bezier(0.65, 0, 0.15, 1),
-      bottom 1000ms cubic-bezier(0.65, 0, 0.15, 1),
-      left 1000ms cubic-bezier(0.65, 0, 0.15, 1),
+    transform-origin: center center;
+    will-change: transform, opacity;
+    transition: transform 1000ms cubic-bezier(0.65, 0, 0.15, 1),
       opacity 360ms ease 640ms;
   }
 

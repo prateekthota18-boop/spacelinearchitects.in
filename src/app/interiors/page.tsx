@@ -9,19 +9,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { PortfolioGrid } from "@/components/PortfolioGrid";
 import { ButtonLink } from "@/components/Button";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Interior Designers in Pune",
   description:
     "Explore residential and commercial interior design projects in Pune by Spaceline Architects, including living rooms, bedrooms, modular kitchens, and turnkey interiors.",
-  alternates: { canonical: "/interiors" },
-  openGraph: {
-    title: "Interior Designers in Pune | Spaceline Architects",
-    description:
-      "Explore residential and commercial interior design projects in Pune by Spaceline Architects, including living rooms, bedrooms, modular kitchens, and turnkey interiors.",
-    url: "/interiors",
-  },
-};
+  path: "/interiors",
+});
 
 export default function InteriorsPage() {
   return (

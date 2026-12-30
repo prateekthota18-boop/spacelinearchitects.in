@@ -5,21 +5,15 @@ import { PageHeader } from "@/components/PageHeader";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { TrackedAnchor } from "@/components/TrackedAnchor";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "Contact Spaceline Architects | Architects in Pune",
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: "Contact Spaceline Architects | Architects in Pune",
+  absoluteTitle: true,
   description:
     "Contact Spaceline Architects in Autadwadi Handewadi, Nyati County, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
-  alternates: { canonical: "/contact" },
-  openGraph: {
-    title: "Contact Spaceline Architects | Architects in Pune",
-    description:
-      "Contact Spaceline Architects in Autadwadi Handewadi, Nyati County, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
-    url: "/contact",
-  },
-};
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

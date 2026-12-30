@@ -41,6 +41,8 @@ export const products: ProductEntry[] = [
       src: "/images/products/ceiling-01",
       alt: "Architectural false ceiling with recessed cove lighting, matte black track, and linear timber baffles",
       widths: [640, 1024, 1152],
+      width: 1152,
+      height: 864,
     },
   },
   {
@@ -70,6 +72,8 @@ export const products: ProductEntry[] = [
       src: "/images/products/materials-01",
       alt: "Curated architectural samples including travertine, lime plaster, oak veneer, linen, and matte black profile",
       widths: [640, 1024, 1152],
+      width: 1152,
+      height: 864,
     },
   },
   {

@@ -6,21 +6,15 @@ import { RuleFrame } from "@/components/RuleFrame";
 import { ButtonLink } from "@/components/Button";
 import { Reveal } from "@/components/Reveal";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "About Spaceline Architects | Ar. Pranay Ghule, Pune",
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: "About Spaceline Architects | Ar. Pranay Ghule, Pune",
+  absoluteTitle: true,
   description:
     "About Spaceline Architects, an architecture and interior design studio in Autadwadi Handewadi, Nyati County, NIBM, Pune established in 2020 and led by Ar. Pranay Popatrao Ghule.",
-  alternates: { canonical: "/about" },
-  openGraph: {
-    title: "About Spaceline Architects | Ar. Pranay Ghule, Pune",
-    description:
-      "About Spaceline Architects, an architecture and interior design studio in Autadwadi Handewadi, Nyati County, NIBM, Pune established in 2020 and led by Ar. Pranay Popatrao Ghule.",
-    url: "/about",
-  },
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
   const [, cabinPhoto, nichesPhoto, waitingPhoto] = site.studioPhotos.items;

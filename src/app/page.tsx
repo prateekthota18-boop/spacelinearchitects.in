@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { preload } from "react-dom";
 import type { Metadata } from "next";
 import { site } from "@content/site";
+import { buildPageMetadata } from "@/lib/seo";
 import { homeFeaturedProjects } from "@content/projects";
 import { ButtonLink } from "@/components/Button";
 import { ImageSlot } from "@/components/ImageSlot";
@@ -11,17 +13,28 @@ import { ProcessSection } from "@/components/ProcessSection";
 import { HeroSection } from "@/components/HeroSection";
 import { TestimonialsStrip } from "@/components/TestimonialsStrip";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "Architects & Interior Designers in Pune | Spaceline Architects",
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: "Architects & Interior Designers in Pune | Spaceline Architects",
+  absoluteTitle: true,
   description:
     "Spaceline Architects is an architecture and interior design studio in Pune, Maharashtra, established in 2020. Residential, commercial, and false ceiling solutions.",
-  alternates: { canonical: "/" },
-};
+  path: "/",
+});
 
 export default function HomePage() {
   const [proj1, proj2, proj3, proj4] = homeFeaturedProjects;
+  const heroAvifSrcSet = site.hero.image.widths
+    .map((w) => `${site.hero.image.src}-${w}.avif ${w}w`)
+    .join(", ");
+
+  // Hoist responsive hero AVIF preload into <head> on `/` only (zero duplicate requests)
+  preload(`${site.hero.image.src}-1600.avif`, {
+    as: "image",
+    type: "image/avif",
+    imageSrcSet: heroAvifSrcSet,
+    imageSizes: "(max-width: 1024px) 100vw, 100vw",
+    fetchPriority: "high",
+  });
 
   return (
     <>

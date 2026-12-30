@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { site, SITE_URL } from "@content/site";
+import { site } from "@content/site";
+import {
+  getShareImageUrl,
+  getValidSiteUrl,
+  isIndexableProduction,
+} from "@/lib/seo";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
@@ -20,14 +25,13 @@ const lato = localFont({
   display: "swap",
 });
 
-const isPreview = process.env.CF_PAGES_BRANCH
-  ? process.env.CF_PAGES_BRANCH !== "main" &&
-    process.env.CF_PAGES_BRANCH !== "production"
-  : process.env.NEXT_PUBLIC_IS_PREVIEW === "true";
+const validSiteUrl = getValidSiteUrl();
+const shareImageUrl = getShareImageUrl();
+const allowIndex = isIndexableProduction();
 
 export const metadata: Metadata = {
-  // Uses SITE_URL when confirmed; falls back locally to localhost without inventing a domain
-  metadataBase: new URL(SITE_URL || "http://localhost:3000"),
+  // Only set metadataBase when a valid production SITE_URL is configured (never localhost)
+  ...(validSiteUrl ? { metadataBase: new URL(validSiteUrl) } : {}),
   title: {
     default: site.seo.defaultTitle,
     template: "%s | Spaceline Architects",
@@ -39,24 +43,28 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: site.seo.defaultTitle,
     description: site.seo.defaultDescription,
-    images: [
-      {
-        url: "/brand/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Spaceline Architects — Pune, Maharashtra",
-      },
-    ],
+    ...(shareImageUrl
+      ? {
+          images: [
+            {
+              url: shareImageUrl,
+              width: 1200,
+              height: 630,
+              alt: "Spaceline Architects — Pune, Maharashtra",
+            },
+          ],
+        }
+      : {}),
   },
   twitter: {
     card: "summary_large_image",
     title: site.seo.defaultTitle,
     description: site.seo.defaultDescription,
-    images: ["/brand/og-image.png"],
+    ...(shareImageUrl ? { images: [shareImageUrl] } : {}),
   },
-  robots: isPreview
-    ? { index: false, follow: false }
-    : { index: true, follow: true },
+  robots: allowIndex
+    ? { index: true, follow: true }
+    : { index: false, follow: false },
 };
 
 const introGuardScript = `(function(){try{var p=location.pathname;var r=matchMedia('(prefers-reduced-motion: reduce)').matches;if(p!=='/'||r){document.documentElement.dataset.introSkip='1';document.documentElement.dataset.introState='done';}else{document.documentElement.dataset.introState='playing';}}catch(e){}})();`;
@@ -70,12 +78,6 @@ export default function RootLayout({
     <html lang="en" className={lato.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: introGuardScript }} />
-        <link
-          rel="preload"
-          as="image"
-          href="/brand/spaceline-logo-white-md.webp"
-          type="image/webp"
-        />
       </head>
       <body className="min-h-screen flex flex-col bg-[var(--brand-white)] text-[var(--brand-charcoal)] font-sans">
         <IntroOverlay />

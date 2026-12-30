@@ -37,6 +37,8 @@ export function Picture({
       <img
         src={`${image.src}-${largest}.webp${versionSuffix}`}
         alt={image.alt}
+        width={image.width}
+        height={image.height}
         loading={priority ? "eager" : "lazy"}
         decoding={priority ? "sync" : "async"}
         fetchPriority={priority ? "high" : undefined}

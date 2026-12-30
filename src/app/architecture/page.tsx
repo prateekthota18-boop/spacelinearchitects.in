@@ -9,19 +9,14 @@ import { PageHeader } from "@/components/PageHeader";
 import { PortfolioGrid } from "@/components/PortfolioGrid";
 import { ButtonLink } from "@/components/Button";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Architecture Firm in Pune",
   description:
     "Explore residential architecture, villa and bungalow design, and commercial architectural planning in Pune by Spaceline Architects.",
-  alternates: { canonical: "/architecture" },
-  openGraph: {
-    title: "Architecture Firm in Pune | Spaceline Architects",
-    description:
-      "Explore residential architecture, villa and bungalow design, and commercial architectural planning in Pune by Spaceline Architects.",
-    url: "/architecture",
-  },
-};
+  path: "/architecture",
+});
 
 export default function ArchitecturePage() {
   return (

@@ -48,7 +48,7 @@ export function MobileMenu({ open, onClose, pathname }: MobileMenuProps) {
       className="fixed inset-0 z-50 lg:hidden flex flex-col bg-[var(--brand-white)]"
     >
       {/* Top row matching header height */}
-      <div className="container-arch h-[72px] lg:h-[84px] flex items-center justify-between hairline-b shrink-0">
+      <div className="container-arch max-[769px]:!px-5 h-[68px] min-[769px]:h-[72px] lg:h-[84px] flex items-center justify-between hairline-b shrink-0">
         <Link
           href="/"
           onClick={onClose}
@@ -61,7 +61,7 @@ export function MobileMenu({ open, onClose, pathname }: MobileMenuProps) {
             width={280}
             height={203}
             decoding="async"
-            className="h-[52px] w-auto object-contain"
+            className="h-[46px] min-[769px]:h-[52px] w-auto object-contain"
           />
         </Link>
 
@@ -70,14 +70,15 @@ export function MobileMenu({ open, onClose, pathname }: MobileMenuProps) {
           type="button"
           onClick={onClose}
           aria-label="Close navigation menu"
-          className="inline-flex items-center justify-center w-11 h-11 border border-[var(--brand-charcoal)] text-[var(--brand-charcoal)] hover:bg-[var(--brand-charcoal)] hover:text-[var(--brand-white)] transition-colors"
+          className="inline-flex items-center justify-center w-11 h-11 max-[769px]:border-0 border border-[var(--brand-charcoal)] text-[var(--brand-charcoal)] hover:bg-[var(--brand-charcoal)] hover:text-[var(--brand-white)] transition-colors"
         >
           <svg
-            width="18"
-            height="18"
+            width="22"
+            height="22"
             viewBox="0 0 18 18"
             fill="none"
             aria-hidden="true"
+            className="w-[22px] h-[22px] min-[769px]:w-[18px] min-[769px]:h-[18px]"
           >
             <path
               d="M3 3L15 15M15 3L3 15"

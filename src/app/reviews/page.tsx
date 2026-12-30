@@ -4,18 +4,16 @@ import { PageHeader } from "@/components/PageHeader";
 import { ReviewCard } from "@/components/ReviewCard";
 import { OverallRatingBlock } from "@/components/OverallRatingBlock";
 import { ButtonLink } from "@/components/Button";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "Client Reviews | Spaceline Architects, Pune",
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: "Client Reviews | Spaceline Architects, Pune",
+  absoluteTitle: true,
   description:
     "Read Google reviews from clients who worked with Spaceline Architects in Pune across architecture and interior design projects.",
-  alternates: { canonical: "/reviews" },
-  robots: hasPublishedReviews
-    ? { index: true, follow: true }
-    : { index: false, follow: false },
-};
+  path: "/reviews",
+  index: hasPublishedReviews,
+});
 
 export default function ReviewsPage() {
   const items = getDisplayReviews();

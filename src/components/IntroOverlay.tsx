@@ -77,7 +77,7 @@ export function IntroOverlay() {
         heroImg.addEventListener("error", done, { once: true });
       } else {
         const preload = new Image();
-        preload.src = `${site.hero.image.src}-1344.webp`;
+        preload.src = `${site.hero.image.src}-1600.webp`;
         preload.onload = done;
         preload.onerror = done;
       }
@@ -197,21 +197,32 @@ export function IntroOverlay() {
         }}
       />
 
-      {/* Expanding thin architectural line matching the logo's frame geometry */}
-      {isExpanding && aperture ? (
-        <span
-          className={`intro-expand-frame pointer-events-none fixed border border-[rgba(220,194,156,0.9)] ${
-            expanded ? "intro-expand-frame-open" : ""
-          }`}
-          style={{
-            top: expanded ? -4 : aperture.top,
-            right: expanded ? -4 : aperture.right,
-            bottom: expanded ? -4 : aperture.bottom,
-            left: expanded ? -4 : aperture.left,
-            opacity: expanded ? 0 : 1,
-          }}
-        />
-      ) : null}
+      {/* Expanding thin architectural line — GPU-composited transform (zero CLS / layout thrash) */}
+      {isExpanding && aperture
+        ? (() => {
+            const fullW = vw + 8;
+            const fullH = vh + 8;
+            const apW = Math.max(1, vw - aperture.left - aperture.right);
+            const apH = Math.max(1, vh - aperture.top - aperture.bottom);
+            const dx = aperture.left + apW / 2 - vw / 2;
+            const dy = aperture.top + apH / 2 - vh / 2;
+            const sx = apW / fullW;
+            const sy = apH / fullH;
+            return (
+              <span
+                className={`intro-expand-frame pointer-events-none fixed -inset-1 border border-[rgba(220,194,156,0.9)] ${
+                  expanded ? "intro-expand-frame-open" : ""
+                }`}
+                style={{
+                  transform: expanded
+                    ? "translate3d(0px, 0px, 0px) scale(1, 1)"
+                    : `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0px) scale(${sx.toFixed(5)}, ${sy.toFixed(5)})`,
+                  opacity: expanded ? 0 : 1,
+                }}
+              />
+            );
+          })()
+        : null}
 
       {/* Centered exact logo reveal unit */}
       <div

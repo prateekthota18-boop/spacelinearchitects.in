@@ -18,7 +18,7 @@ export function Header() {
   return (
     <>
       <header className="sticky top-0 z-40 w-full bg-[var(--brand-white)] border-b border-[var(--rule-hairline)]">
-        <div className="container-arch h-[72px] lg:h-[84px] flex items-center justify-between gap-6">
+        <div className="container-arch max-[769px]:!px-5 h-[68px] min-[769px]:h-[72px] lg:h-[84px] flex items-center justify-between gap-6">
           {/* Brand logo — charcoal on white */}
           <Link
             href="/"
@@ -31,7 +31,7 @@ export function Header() {
               width={280}
               height={203}
               decoding="async"
-              className="h-[52px] lg:h-[60px] w-auto object-contain"
+              className="h-[46px] min-[769px]:h-[52px] lg:h-[60px] w-auto object-contain"
             />
           </Link>
 
@@ -84,17 +84,18 @@ export function Header() {
             aria-label="Open navigation menu"
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
-            className="lg:hidden inline-flex items-center justify-center w-11 h-11 border border-[var(--brand-charcoal)] text-[var(--brand-charcoal)] hover:bg-[var(--brand-charcoal)] hover:text-[var(--brand-white)] transition-colors"
+            className="lg:hidden inline-flex items-center justify-center w-11 h-11 max-[769px]:border-0 border border-[var(--brand-charcoal)] text-[var(--brand-charcoal)] hover:bg-[var(--brand-charcoal)] hover:text-[var(--brand-white)] transition-colors"
           >
             <svg
-              width="20"
-              height="14"
-              viewBox="0 0 20 14"
+              width="24"
+              height="16"
+              viewBox="0 0 24 16"
               fill="none"
               aria-hidden="true"
+              className="w-6 h-4 min-[769px]:w-[20px] min-[769px]:h-[14px]"
             >
               <path
-                d="M0 1H20M0 7H20M0 13H20"
+                d="M0 1H24M0 8H24M0 15H24"
                 stroke="currentColor"
                 strokeWidth="1.5"
               />

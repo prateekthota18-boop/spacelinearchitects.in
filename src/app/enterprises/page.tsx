@@ -4,21 +4,15 @@ import { PageHeader } from "@/components/PageHeader";
 import { EnterpriseCatalogue } from "@/components/EnterpriseCatalogue";
 import { ButtonLink } from "@/components/Button";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: {
-    absolute: "Spaceline Enterprises | False Ceiling & Materials in Pune",
-  },
+export const metadata: Metadata = buildPageMetadata({
+  title: "Spaceline Enterprises | False Ceiling & Materials in Pune",
+  absoluteTitle: true,
   description:
     "Spaceline Enterprises supplies false ceiling solutions and other architectural and interior materials in Pune. Enquire directly for product details and specifications.",
-  alternates: { canonical: "/enterprises" },
-  openGraph: {
-    title: "Spaceline Enterprises | False Ceiling & Materials in Pune",
-    description:
-      "Spaceline Enterprises supplies false ceiling solutions and other architectural and interior materials in Pune. Enquire directly for product details and specifications.",
-    url: "/enterprises",
-  },
-};
+  path: "/enterprises",
+});
 
 export default function EnterprisesPage() {
   return (
