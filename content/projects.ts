@@ -32,13 +32,17 @@ export const ARCHITECTURE_CATEGORY_ORDER = [
 
 export const INTERIORS_CATEGORY_ORDER = [
   "Living Rooms",
+  "TV Units",
   "Bedrooms",
   "Kitchens",
   "Dining Areas",
+  "Foyers & Entrances",
+  "False Ceilings",
   "Full Home Interiors",
   "Turnkey Interiors",
   "Commercial Interiors",
   "Renovation & Remodelling",
+  "Other Interiors",
 ] as const;
 
 export type ArchitectureCategory = (typeof ARCHITECTURE_CATEGORY_ORDER)[number];
@@ -198,7 +202,7 @@ export const projects: ProjectEntry[] = [
     caption: "Details on request",
     aspect: "4/3",
     placeholderLabel: "Interior project image",
-    featuredOnHome: true,
+    showInGallery: false,
     image: {
       src: "/images/projects/int-01",
       alt: "Minimalist living room interior with warm lime-plaster walls, oak panelling, and travertine flooring",
@@ -216,7 +220,7 @@ export const projects: ProjectEntry[] = [
     caption: "Details on request",
     aspect: "4/5",
     placeholderLabel: "Interior project image",
-    featuredOnHome: true,
+    showInGallery: false,
     image: {
       src: "/images/projects/int-02",
       alt: "Calm bedroom interior with fluted oak headboard, beige linens, and travertine bedside table",
@@ -226,22 +230,186 @@ export const projects: ProjectEntry[] = [
     },
   },
   {
-    id: "int-03",
+    id: "int-05",
     discipline: "Interiors",
-    title: "Spatial interior study",
+    title: "Double-Height Living Room",
     category: "Interiors",
-    caption: "Details on request",
-    aspect: "16/10",
-    placeholderLabel: "Interior project image",
+    portfolioCategory: "Living Rooms",
+    caption:
+      "Expansive double-height living room with floor-to-ceiling pleated curtains, carved timber tufted seating, and recessed feature wall panelling.",
+    aspect: "4/3",
+    placeholderLabel: "Double-height living room interior design",
+    image: {
+      src: "/images/projects/double-height-living-room-interior-design",
+      alt: "Modern double-height living room interior design with tall pleated curtains, cream tufted sofa, and warm marble flooring.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
   },
   {
-    id: "int-04",
+    id: "int-06",
     discipline: "Interiors",
-    title: "Material and lighting study",
+    title: "Living Room with Curved Mezzanine",
     category: "Interiors",
-    caption: "Details on request",
+    portfolioCategory: "Living Rooms",
+    caption:
+      "Double-height living room overlooking a curved glass-and-wood mezzanine gallery, framed by carved white wall niches and soft indirect lighting.",
     aspect: "4/3",
-    placeholderLabel: "Interior project image",
+    placeholderLabel: "Living room with curved mezzanine interior",
+    featuredOnHome: true,
+    image: {
+      src: "/images/projects/living-room-curved-mezzanine-interior",
+      alt: "Living room interior with cream tufted sofa, carved white decorative wall niches, and a curved glass mezzanine balcony above.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
+  },
+  {
+    id: "int-07",
+    discipline: "Interiors",
+    title: "Custom TV Unit Design",
+    category: "Interiors",
+    portfolioCategory: "TV Units",
+    caption:
+      "Floating TV unit framed against textured grey plaster and a white grid-panelled backdrop, paired with a vertical arched display shelf.",
+    aspect: "4/3",
+    placeholderLabel: "Custom TV unit design",
+    featuredOnHome: true,
+    image: {
+      src: "/images/projects/modern-tv-unit-panel-design",
+      alt: "Custom TV unit design with floating brown console, white grid wall panels, arched display niche, and warm spotlighting.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
+  },
+  {
+    id: "int-08",
+    discipline: "Interiors",
+    title: "Warm Bedroom with Arched Niches",
+    category: "Interiors",
+    portfolioCategory: "Bedrooms",
+    caption:
+      "Bedroom featuring a warm ochre feature wall with illuminated arched niches, vertical wood panelling, and built-in wardrobe storage.",
+    aspect: "4/3",
+    placeholderLabel: "Warm bedroom interior design",
+    image: {
+      src: "/images/projects/warm-bedroom-arched-niches-design",
+      alt: "Modern bedroom interior design with warm ochre wall, lit arched niches, vertical wood panelling, and built-in wooden wardrobe.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
+  },
+  {
+    id: "int-09",
+    discipline: "Interiors",
+    title: "Twin Bedroom Design",
+    category: "Interiors",
+    portfolioCategory: "Bedrooms",
+    caption:
+      "Twin bedroom arranged around a central arched botanical wall mural, twin recessed arches, and a pastel upholstered headboard pairing.",
+    aspect: "4/3",
+    placeholderLabel: "Twin bedroom interior design",
+    image: {
+      src: "/images/projects/twin-bedroom-arched-mural-design",
+      alt: "Twin bedroom interior design with two single beds, central arched tree mural, recessed wall arches, and Roman window blind.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
+  },
+  {
+    id: "int-10",
+    discipline: "Interiors",
+    title: "Foyer and Staircase Hall",
+    category: "Interiors",
+    portfolioCategory: "Foyers & Entrances",
+    caption:
+      "Bright entrance hall with a marble staircase, timber-and-glass balustrade, recessed cove lighting, and a compact vanity niche.",
+    aspect: "4/3",
+    placeholderLabel: "Foyer and staircase hall interior",
+    image: {
+      src: "/images/projects/foyer-staircase-hall-interior-design",
+      alt: "Entrance foyer and staircase hall with marble steps, wooden handrail, glass railing, and warm cove ceiling lighting.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
+  },
+  {
+    id: "int-11",
+    discipline: "Interiors",
+    title: "Entrance Foyer and Carved Doorway",
+    category: "Interiors",
+    portfolioCategory: "Foyers & Entrances",
+    caption:
+      "Entrance area pairing a carved timber doorway frame with a backlit arched feature wall, modern wood door, and warm cove ceiling.",
+    aspect: "4/3",
+    placeholderLabel: "Entrance foyer and carved doorway",
+    image: {
+      src: "/images/projects/entrance-foyer-arched-niche-design",
+      alt: "Home entrance foyer with carved wooden doorway, backlit arched feature wall, marble flooring, and warm pendant lighting.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
+  },
+  {
+    id: "int-12",
+    discipline: "Interiors",
+    title: "Cove False Ceiling with Medallion",
+    category: "Interiors",
+    portfolioCategory: "False Ceilings",
+    caption:
+      "Layered false ceiling with recessed warm cove lighting, downlights, and a circular painted ceiling medallion anchoring the pendant light.",
+    aspect: "4/3",
+    placeholderLabel: "Layered cove false ceiling design",
+    image: {
+      src: "/images/projects/mandala-false-ceiling-cove-lighting",
+      alt: "Modern false ceiling design with layered gypsum cove lighting, downlights, circular painted medallion, and glass mezzanine railing.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
+  },
+  {
+    id: "int-13",
+    discipline: "Interiors",
+    title: "Study Desk and Arched Shelving",
+    category: "Interiors",
+    portfolioCategory: "Other Interiors",
+    caption:
+      "Built-in curved timber study desk paired with pastel arched display niches and warm recessed LED strip lighting.",
+    aspect: "4/3",
+    placeholderLabel: "Curved study desk and arched shelving",
+    image: {
+      src: "/images/projects/curved-study-desk-arched-shelves-design",
+      alt: "Built-in curved wooden study desk beneath mint-green arched wall shelves with warm integrated LED lighting.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1333,
+    },
+  },
+  {
+    id: "int-14",
+    discipline: "Interiors",
+    title: "Backlit Arched Wall Relief",
+    category: "Interiors",
+    portfolioCategory: "Other Interiors",
+    caption:
+      "Full-height sculpted wall relief framed inside a scalloped arch niche with concealed perimeter lighting.",
+    aspect: "4/3",
+    placeholderLabel: "Backlit arched heritage wall relief",
+    image: {
+      src: "/images/projects/backlit-arched-heritage-wall-relief",
+      alt: "Custom backlit sculptural wall relief framed inside a traditional scalloped arch niche in a home interior.",
+      widths: [640, 1024, 1333],
+      width: 1333,
+      height: 2000,
+    },
   },
 ];
 
@@ -249,4 +417,6 @@ export const homeFeaturedProjects = projects.filter((p) => p.featuredOnHome);
 export const architectureProjects = projects.filter(
   (p) => p.discipline === "Architecture" && p.showInGallery !== false
 );
-export const interiorsProjects = projects.filter((p) => p.discipline === "Interiors");
+export const interiorsProjects = projects.filter(
+  (p) => p.discipline === "Interiors" && p.showInGallery !== false
+);

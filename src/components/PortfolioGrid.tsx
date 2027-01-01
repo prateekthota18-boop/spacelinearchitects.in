@@ -79,6 +79,9 @@ export function PortfolioGrid({
       <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 lg:gap-x-10 gap-y-10 lg:gap-y-12">
         {visibleProjects.map((project, index) => {
           const badge = project.portfolioCategory ?? project.category;
+          const isPortrait =
+            Boolean(project.image?.width && project.image?.height) &&
+            (project.image!.height! > project.image!.width!);
           const slotTone =
             project.discipline === "Architecture"
               ? index % 2 === 0
@@ -99,6 +102,11 @@ export function PortfolioGrid({
                 tone={slotTone}
                 image={project.image}
                 sizes="(max-width: 768px) 100vw, 50vw"
+                imageClassName={
+                  isPortrait
+                    ? "w-full h-full object-contain bg-[var(--brand-beige)]"
+                    : undefined
+                }
                 showFrame={false}
                 hoverScale
               />

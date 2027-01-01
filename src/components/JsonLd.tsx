@@ -1,4 +1,5 @@
-import { site, SITE_URL } from "@content/site";
+import { site } from "@content/site";
+import { getValidSiteUrl } from "@/lib/seo";
 
 interface JsonLdProps {
   data: Record<string, unknown>;
@@ -14,7 +15,7 @@ export function JsonLd({ data }: JsonLdProps) {
 }
 
 export function getStudioJsonLd(): Record<string, unknown> {
-  const baseUrl = SITE_URL || undefined;
+  const baseUrl = getValidSiteUrl() ?? undefined;
   return {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
@@ -61,6 +62,7 @@ export function getStudioJsonLd(): Record<string, unknown> {
 }
 
 export function getFounderJsonLd(): Record<string, unknown> {
+  const baseUrl = getValidSiteUrl();
   return {
     "@context": "https://schema.org",
     "@type": "Person",
@@ -70,7 +72,7 @@ export function getFounderJsonLd(): Record<string, unknown> {
     worksFor: {
       "@type": "ProfessionalService",
       name: site.name,
-      ...(SITE_URL ? { url: SITE_URL } : {}),
+      ...(baseUrl ? { url: baseUrl } : {}),
     },
   };
 }
@@ -78,6 +80,7 @@ export function getFounderJsonLd(): Record<string, unknown> {
 export function getBreadcrumbJsonLd(
   items: { name: string; path: string }[]
 ): Record<string, unknown> {
+  const baseUrl = getValidSiteUrl();
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -85,7 +88,7 @@ export function getBreadcrumbJsonLd(
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      ...(SITE_URL ? { item: `${SITE_URL}${item.path}` } : {}),
+      ...(baseUrl ? { item: `${baseUrl}${item.path}` } : {}),
     })),
   };
 }

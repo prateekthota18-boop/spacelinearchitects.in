@@ -28,6 +28,7 @@ interface ImageSlotProps {
   sizes?: string;
   priority?: boolean;
   className?: string;
+  imageClassName?: string;
   hoverScale?: boolean;
   showFrame?: boolean;
   caption?: string;
@@ -46,6 +47,7 @@ export function ImageSlot({
   sizes,
   priority = false,
   className = "",
+  imageClassName,
   hoverScale = false,
   showFrame = true,
   caption,
@@ -64,7 +66,12 @@ export function ImageSlot({
               : ""
           }`}
         >
-          <Picture image={image} sizes={sizes} priority={priority} />
+          <Picture
+            image={image}
+            sizes={sizes}
+            priority={priority}
+            className={imageClassName}
+          />
         </div>
       </div>
     );

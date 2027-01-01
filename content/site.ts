@@ -6,7 +6,7 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
   process.env.SITE_URL?.replace(/\/+$/, "") ||
-  "";
+  "https://spacelinearchitects.in";
 
 const WHATSAPP_NUMBER = "919552895005"; // Country code + digits only, no "+". Swap here to test; restore client's number before building.
 const WHATSAPP_DEFAULT_MESSAGE =
@@ -107,11 +107,11 @@ export const site = {
       href: "/interiors",
       imageLabel: "Interiors preview image",
       image: {
-        src: "/images/projects/int-01",
-        alt: "Minimalist beige living room with pale oak panelling, linen sofa, and charcoal table",
-        widths: [640, 1024, 1152],
-        width: 1152,
-        height: 864,
+        src: "/images/projects/living-room-curved-mezzanine-interior",
+        alt: "Living room interior with cream tufted sofa, carved white decorative wall niches, and a curved glass mezzanine balcony above.",
+        widths: [640, 1024, 1600, 1920],
+        width: 2000,
+        height: 1333,
       },
     },
     {
