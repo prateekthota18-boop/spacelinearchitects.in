@@ -88,7 +88,7 @@ export function HeroSection() {
             image={site.hero.image}
             sizes="(max-width: 1024px) 100vw, 100vw"
             priority
-            className="w-full h-full object-cover object-[46%_50%] lg:object-[46%_48%]"
+            className="w-full h-full object-cover object-[50%_46%] lg:object-[50%_46%]"
           />
         </div>
 

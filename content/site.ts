@@ -28,11 +28,11 @@ export const site = {
     primaryCta: { label: "Explore Our Work", href: "/architecture" },
     secondaryCta: { label: "Enquire Now", href: "/contact" },
     image: {
-      src: "/images/hero-residence-evening",
-      alt: "Modern two-storey residential architectural exterior at dusk featuring cantilevered white slabs, warm illuminated wood soffits, dark charcoal facade, vertical timber louvers, and a perforated metal screen",
+      src: "/images/hero-villa-facade",
+      alt: "Modern luxury contemporary residential villa exterior architecture with landscaped garden",
       widths: [640, 1024, 1600, 1920],
       width: 2000,
-      height: 1181,
+      height: 1219,
     },
   },
 
@@ -40,6 +40,10 @@ export const site = {
     name: "Ar. Pranay Ghule",
     role: "Founder & Principal Architect",
     bio: "Pranay Ghule is the Founder and Principal Architect of Spaceline Architects, established in 2020. Driven by a passion for design and innovation, he envisions creating spaces that seamlessly blend aesthetics, functionality, and comfort. His approach focuses on delivering thoughtful architectural and interior design solutions that transform ideas into meaningful spaces.",
+    education: [
+      "Bachelor of Architecture",
+      "Valuation in Immovable Properties",
+    ],
   },
 
   contact: {
@@ -63,12 +67,12 @@ export const site = {
     },
     address: {
       line1: "Office No. 17 & 18, Ganraj Skydale, Road",
-      line2: "Next to Delhi Public School, Autadwadi Handewadi",
+      line2: "Next to Delhi Public School",
       line3: "Nyati County, NIBM, Pune, Maharashtra – 411060",
-      full: "SPACELINE ARCHITECTS, Office No. 17 & 18, Ganraj Skydale, Road, Next to Delhi Public School, Autadwadi Handewadi, Nyati County, NIBM, Pune, Maharashtra – 411060.",
+      full: "SPACELINE ARCHITECTS, Office No. 17 & 18, Ganraj Skydale, Road, Next to Delhi Public School, Nyati County, NIBM, Pune, Maharashtra – 411060.",
       // Replace with the verified Spaceline Architects Google Business Profile Maps link once provided.
       mapsDirectionsUrl:
-        "https://www.google.com/maps/search/?api=1&query=SPACELINE+ARCHITECTS%2C+Office+No.+17+%26+18%2C+Ganraj+Skydale%2C+Road%2C+Next+to+Delhi+Public+School%2C+Autadwadi+Handewadi%2C+Nyati+County%2C+NIBM%2C+Pune%2C+Maharashtra+411060",
+        "https://www.google.com/maps/search/?api=1&query=SPACELINE+ARCHITECTS%2C+Office+No.+17+%26+18%2C+Ganraj+Skydale%2C+Road%2C+Next+to+Delhi+Public+School%2C+Nyati+County%2C+NIBM%2C+Pune%2C+Maharashtra+411060",
     },
   },
 

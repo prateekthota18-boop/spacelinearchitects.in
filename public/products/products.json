@@ -1,0 +1,72 @@
+[
+ {
+  "code": "EDL-1002",
+  "category": "PVC Louvers",
+  "size": "5 inch x 8 feet",
+  "swatch": "louvers/edl-1002.webp",
+  "room": "louvers/edl-1002-room.webp"
+ },
+ {
+  "code": "EDL-1008",
+  "category": "PVC Louvers",
+  "size": "5 inch x 8 feet",
+  "swatch": "louvers/edl-1008.webp",
+  "room": "louvers/edl-1008-room.webp"
+ },
+ {
+  "code": "EDL-1026",
+  "category": "PVC Louvers",
+  "size": "5 inch x 8 feet",
+  "swatch": "louvers/edl-1026.webp",
+  "room": "louvers/edl-1026-room.webp"
+ },
+ {
+  "code": "EDL-1028",
+  "category": "PVC Louvers",
+  "size": "5 inch x 8 feet",
+  "swatch": "louvers/edl-1028.webp",
+  "room": "louvers/edl-1028-room.webp"
+ },
+ {
+  "code": "EDL-1029",
+  "category": "PVC Louvers",
+  "size": "5 inch x 8 feet",
+  "swatch": "louvers/edl-1029.webp",
+  "room": "louvers/edl-1029-room.webp"
+ },
+ {
+  "code": "EP-9002",
+  "category": "Fluted Panels",
+  "size": "305 x 3050 mm",
+  "thickness": "9 mm",
+  "swatch": "fluted/ep-9002.webp"
+ },
+ {
+  "code": "EP-9004",
+  "category": "Fluted Panels",
+  "size": "305 x 3050 mm",
+  "thickness": "9 mm",
+  "swatch": "fluted/ep-9004.webp"
+ },
+ {
+  "code": "EP-9008",
+  "category": "Fluted Panels",
+  "size": "305 x 3050 mm",
+  "thickness": "9 mm",
+  "swatch": "fluted/ep-9008.webp"
+ },
+ {
+  "code": "EP-9103",
+  "category": "Fluted Panels",
+  "size": "305 x 3050 mm",
+  "thickness": "9 mm",
+  "swatch": "fluted/ep-9103.webp"
+ },
+ {
+  "code": "EP-9106",
+  "category": "Fluted Panels",
+  "size": "305 x 3050 mm",
+  "thickness": "9 mm",
+  "swatch": "fluted/ep-9106.webp"
+ }
+]

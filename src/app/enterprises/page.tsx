@@ -1,20 +1,32 @@
+import fs from "node:fs";
+import path from "node:path";
 import type { Metadata } from "next";
-import { site } from "@content/site";
 import { PageHeader } from "@/components/PageHeader";
-import { EnterpriseCatalogue } from "@/components/EnterpriseCatalogue";
-import { ButtonLink } from "@/components/Button";
+import {
+  EnterpriseCatalogue,
+  type EnterpriseProduct,
+} from "@/components/EnterpriseCatalogue";
 import { JsonLd, getBreadcrumbJsonLd } from "@/components/JsonLd";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Spaceline Enterprises | False Ceiling & Materials in Pune",
+  title: "Spaceline Enterprises | Wall Panels & Ceiling Materials in Pune",
   absoluteTitle: true,
   description:
-    "Spaceline Enterprises supplies false ceiling solutions and other architectural and interior materials in Pune. Enquire directly for product details and specifications.",
+    "Wall panels and ceiling materials for interior projects in Pune. Browse Fluted Panels, PVC Louvers, and PVC Ceiling designs from Spaceline Enterprises.",
   path: "/enterprises",
 });
 
+function loadEnterpriseProducts(): EnterpriseProduct[] {
+  const filePath = path.join(process.cwd(), "public", "products", "products.json");
+  const raw = fs.readFileSync(filePath, "utf8");
+  const parsed = JSON.parse(raw);
+  return Array.isArray(parsed) ? parsed : [];
+}
+
 export default function EnterprisesPage() {
+  const products = loadEnterpriseProducts();
+
   return (
     <>
       <JsonLd
@@ -23,11 +35,11 @@ export default function EnterprisesPage() {
           { name: "Enterprises", path: "/enterprises" },
         ])}
       />
-      {/* Plain Lato heading — no imitated logo since spaceline-enterprises-logo.* is not provided */}
+
       <PageHeader
         eyebrow="Materials & Supply"
         title="Spaceline Enterprises"
-        description="False ceiling solutions and other materials for architectural and interior projects in Pune. Browse categories below and enquire directly for specifications."
+        description="Wall panels and ceiling materials for interior projects in Pune."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Enterprises" },
@@ -35,34 +47,9 @@ export default function EnterprisesPage() {
         tone="white"
       />
 
-      <section className="bg-[var(--brand-white)] py-16 md:py-24">
+      <section className="bg-[var(--brand-white)] py-14 md:py-20">
         <div className="container-arch">
-          <EnterpriseCatalogue />
-        </div>
-      </section>
-
-      {/* Enquiry Strip */}
-      <section className="bg-[var(--brand-beige)] border-t border-[var(--rule-hairline)] py-20 md:py-24">
-        <div className="container-arch flex flex-col md:flex-row md:items-center md:justify-between gap-8">
-          <div className="space-y-3 max-w-2xl">
-            <p className="eyebrow text-[var(--ink-subtle)]">
-              Spaceline Enterprises
-            </p>
-            <h2 className="text-[clamp(1.75rem,3vw,2.5rem)] font-light text-[var(--brand-charcoal)]">
-              Need false ceiling solutions or material details?
-            </h2>
-            <p className="text-sm sm:text-base text-[var(--ink-muted)] leading-relaxed">
-              Send an enquiry with your requirement and our team in {site.city}{" "}
-              will follow up directly.
-            </p>
-          </div>
-          <ButtonLink
-            href="/contact?service=Enterprises"
-            variant="primary"
-            size="lg"
-          >
-            Enquire Now <span aria-hidden="true">&rarr;</span>
-          </ButtonLink>
+          <EnterpriseCatalogue products={products} />
         </div>
       </section>
     </>

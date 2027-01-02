@@ -11,7 +11,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: "Contact Spaceline Architects | Architects in Pune",
   absoluteTitle: true,
   description:
-    "Contact Spaceline Architects in Autadwadi Handewadi, Nyati County, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
+    "Contact Spaceline Architects in Nyati County, NIBM, Pune for residential or commercial architecture, interior design, and false ceiling material enquiries.",
   path: "/contact",
 });
 
@@ -27,7 +27,7 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="Contact Spaceline Architects."
-        description="Enquire about residential or commercial architecture, interior design, or false ceiling materials at our studio in Autadwadi Handewadi, Nyati County, NIBM, Pune."
+        description="Enquire about residential or commercial architecture, interior design, or false ceiling materials at our studio in Nyati County, NIBM, Pune."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Contact" },
@@ -128,8 +128,8 @@ export default function ContactPage() {
                 </h3>
                 <p className="text-sm leading-relaxed text-[var(--brand-charcoal)] opacity-85">
                   Office No. 17 &amp; 18, Ganraj Skydale, Road, Next to Delhi
-                  Public School, Autadwadi Handewadi, Nyati County, NIBM, Pune,
-                  Maharashtra &ndash; 411060.
+                  Public School, Nyati County, NIBM, Pune, Maharashtra &ndash;
+                  411060.
                 </p>
                 <div className="pt-2">
                   <a

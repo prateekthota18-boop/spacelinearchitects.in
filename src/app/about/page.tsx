@@ -12,7 +12,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: "About Spaceline Architects | Ar. Pranay Ghule, Pune",
   absoluteTitle: true,
   description:
-    "About Spaceline Architects, an architecture and interior design studio in Autadwadi Handewadi, Nyati County, NIBM, Pune established in 2020 and led by Ar. Pranay Popatrao Ghule.",
+    "About Spaceline Architects, an architecture and interior design studio in Nyati County, NIBM, Pune established in 2020 and led by Ar. Pranay Popatrao Ghule.",
   path: "/about",
 });
 
@@ -113,8 +113,8 @@ export default function AboutPage() {
                 <span className="rule-accent" aria-hidden="true" />
                 <div className="space-y-4 text-base leading-[1.8] text-[var(--ink-muted)]">
                   <p>
-                    Founded in {site.established} in Autadwadi Handewadi, Nyati
-                    County, NIBM, {site.city}, {site.name} handles residential and commercial
+                    Founded in {site.established} in Nyati County, NIBM,{" "}
+                    {site.city}, {site.name} handles residential and commercial
                     work from early architectural planning through finished
                     interiors.
                   </p>
@@ -258,11 +258,25 @@ export default function AboutPage() {
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
                 <div className="lg:col-span-4 max-w-sm lg:max-w-none">
-                  <ImageSlot
-                    label="Founder portrait"
-                    aspect="4/5"
-                    tone="beige"
-                  />
+                  <div className="relative overflow-hidden aspect-[4/5] bg-[var(--brand-white)] border border-[rgba(43,43,41,0.18)]">
+                    <img
+                      src="/founder.webp"
+                      alt="Ar. Pranay Popatrao Ghule, Founder and Principal Architect"
+                      width={930}
+                      height={1162}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover object-top"
+                    />
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute top-3.5 left-3.5 w-3.5 h-3.5 border-t border-l border-[rgba(43,43,41,0.32)]"
+                    />
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute bottom-3.5 right-3.5 w-3.5 h-3.5 border-b border-r border-[rgba(43,43,41,0.32)]"
+                    />
+                  </div>
                 </div>
                 <div className="lg:col-span-8 space-y-6">
                   <div>
@@ -277,6 +291,16 @@ export default function AboutPage() {
                   <p className="text-base sm:text-[17px] leading-[1.8] text-[var(--brand-charcoal)] max-w-2xl">
                     {site.founder.bio}
                   </p>
+                  <div className="pt-4 border-t border-[rgba(43,43,41,0.18)] max-w-2xl">
+                    <p className="eyebrow text-[11px] text-[var(--brand-charcoal)] opacity-75">
+                      Education
+                    </p>
+                    <ul className="mt-2.5 space-y-1.5 text-sm sm:text-[15px] text-[var(--brand-charcoal)]">
+                      {site.founder.education.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               </div>
             </RuleFrame>

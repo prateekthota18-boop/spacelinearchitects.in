@@ -63,6 +63,8 @@ export interface ProjectEntry {
   /** Set false to hide legacy placeholder entries from /architecture or /interiors while keeping homepage references intact */
   showInGallery?: boolean;
   image?: SlotImageData;
+  /** Optional multi-image gallery for projects with multiple views grouped under one card */
+  gallery?: SlotImageData[];
 }
 
 export const projects: ProjectEntry[] = [
@@ -111,6 +113,7 @@ export const projects: ProjectEntry[] = [
       "A contemporary home featuring bold geometric forms, a distinctive house elevation design, and a balanced combination of earthy tones and modern finishes.",
     aspect: "4/3",
     placeholderLabel: "Modern house design exterior elevation",
+    showInGallery: false,
     image: {
       src: "/images/projects/modern-house-design",
       alt: "Modern house design with contemporary exterior elevation.",
@@ -129,7 +132,7 @@ export const projects: ProjectEntry[] = [
       "A thoughtfully designed modern villa combining clean architectural lines, textured surfaces, wooden accents, and landscaped outdoor spaces.",
     aspect: "4/3",
     placeholderLabel: "Modern villa design front elevation",
-    featuredOnHome: true,
+    showInGallery: false,
     image: {
       src: "/images/projects/modern-villa-design",
       alt: "Modern villa design with stylish front elevation.",
@@ -148,6 +151,7 @@ export const projects: ProjectEntry[] = [
       "A distinctive multi-storey home exterior design featuring layered architectural forms, expansive windows, and modern facade finishes.",
     aspect: "4/3",
     placeholderLabel: "Modern home design exterior elevation",
+    showInGallery: false,
     image: {
       src: "/images/projects/modern-home-design",
       alt: "Modern home design with attractive exterior elevation.",
@@ -166,12 +170,209 @@ export const projects: ProjectEntry[] = [
       "A welcoming bungalow design featuring a refined exterior palette, spacious balconies, considered architectural details, and landscaped surroundings.",
     aspect: "4/3",
     placeholderLabel: "Modern bungalow design front elevation",
+    showInGallery: false,
     image: {
       src: "/images/projects/modern-bungalow-design",
       alt: "Modern bungalow design with beautiful front elevation.",
       widths: [640, 1024, 1600, 1920],
       width: 2000,
       height: 1181,
+    },
+  },
+  {
+    id: "arch-r01",
+    discipline: "Architecture",
+    title: "Modern Apartment Design",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A multi-storey residential apartment featuring glass-railed balconies, decorative vertical facade screens, rooftop pergolas, landscaped courtyard seating, a play area, and an inviting entrance archway.",
+    aspect: "4/3",
+    placeholderLabel: "Multi-storey residential apartment building exterior",
+    image: {
+      src: "/images/projects/modern-residential-apartment-aerial-view",
+      alt: "Aerial view of a modern residential apartment building showing rooftop pergolas, landscaped courtyard, play area, and dual-wing glass balconies.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1692,
+    },
+    gallery: [
+      {
+        src: "/images/projects/modern-residential-apartment-aerial-view",
+        alt: "Aerial view of a modern residential apartment building showing rooftop pergolas, landscaped courtyard, play area, and dual-wing glass balconies.",
+        widths: [640, 1024, 1600, 1920],
+        width: 2000,
+        height: 1692,
+      },
+      {
+        src: "/images/projects/contemporary-apartment-building-exterior",
+        alt: "Contemporary multi-storey residential apartment building exterior featuring glass balconies, decorative screens, and a ground-level entrance arch.",
+        widths: [640, 1024, 1600, 1920],
+        width: 1923,
+        height: 2000,
+      },
+    ],
+  },
+  {
+    id: "arch-r02",
+    discipline: "Architecture",
+    title: "Modern Villa Design",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A thoughtfully designed modern villa combining projecting roof slabs, warm illuminated wooden soffits, glass balconies, vertical louvers, a perforated screen, and a gated landscaped entrance.",
+    aspect: "4/3",
+    placeholderLabel: "Modern luxury villa exterior design at dusk",
+    featuredOnHome: true,
+    image: {
+      src: "/images/projects/modern-luxury-villa-exterior-design",
+      alt: "Modern luxury villa exterior design at dusk with cantilevered roofs, warm illuminated wood soffits, perforated screen, and gated entrance.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1181,
+    },
+  },
+  {
+    id: "arch-r03",
+    discipline: "Architecture",
+    title: "Modern House Design",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A contemporary home exterior pairing stacked arched openings with warm timber-toned cladding, glass balconies, clean geometric framing, and soft exterior lighting along a tree-lined street.",
+    aspect: "4/3",
+    placeholderLabel: "Luxury modern house exterior architecture",
+    image: {
+      src: "/images/projects/luxury-modern-house-exterior-architecture",
+      alt: "Luxury modern house exterior architecture featuring stacked arched balconies, warm wood-toned panels, and clean geometric framing.",
+      widths: [640, 1024, 1600],
+      width: 1600,
+      height: 1066,
+    },
+  },
+  {
+    id: "arch-r04",
+    discipline: "Architecture",
+    title: "Classical House Design",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A symmetrical classical-style residence anchored by twin fluted columns, a central triangular pediment, arched upper windows, warm neutral wall panels, and neatly framed garden borders.",
+    aspect: "4/3",
+    placeholderLabel: "Classical-style residential house design",
+    image: {
+      src: "/images/projects/classical-style-residential-house-design",
+      alt: "Classical-style residential house design with symmetrical facade, twin fluted columns, triangular pediment, arched windows, and landscaped frontage.",
+      widths: [640, 1024, 1600],
+      width: 1600,
+      height: 1910,
+    },
+  },
+  {
+    id: "arch-r05",
+    discipline: "Architecture",
+    title: "Luxury Residential Building",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A multi-storey residential building uniting tall arched balcony frames, warm beige trims, a perforated vertical facade screen, shaded terrace planters, and a gated ground-level parking area.",
+    aspect: "4/3",
+    placeholderLabel: "Luxury residential building exterior design",
+    image: {
+      src: "/images/projects/luxury-residential-building-exterior-design",
+      alt: "Luxury residential building exterior design with multi-storey arched balconies, warm trim accents, vertical decorative screen, and gated parking.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1125,
+    },
+  },
+  {
+    id: "arch-r06",
+    discipline: "Architecture",
+    title: "Modern Classical Villa",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A grand symmetrical villa featuring tall portico columns, warm yellow stucco walls, stone-patterned side wings, ornate balconies, and a landscaped courtyard framed around a central fountain.",
+    aspect: "4/3",
+    placeholderLabel: "Modern classical house elevation design",
+    image: {
+      src: "/images/projects/modern-classical-house-elevation-design",
+      alt: "Modern classical house elevation design with tall portico columns, symmetrical balconies, stone-patterned wings, and central garden fountain.",
+      widths: [640, 1024, 1600, 1920],
+      width: 1920,
+      height: 1080,
+    },
+  },
+  {
+    id: "arch-r07",
+    discipline: "Architecture",
+    title: "Contemporary House Design",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A contemporary home shown in both daylight and evening views, featuring a louvered roof pergola, framed glass balconies, recessed exterior lighting, and landscaped planter beds.",
+    aspect: "4/3",
+    placeholderLabel: "Contemporary residential house exterior",
+    featuredOnHome: true,
+    image: {
+      src: "/images/projects/contemporary-residential-house-exterior",
+      alt: "Daytime front elevation of a contemporary residential house exterior featuring a white louvered roof pergola, framed glass balconies, and landscaped planters.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1500,
+    },
+    gallery: [
+      {
+        src: "/images/projects/contemporary-residential-house-exterior",
+        alt: "Daytime front elevation of a contemporary residential house exterior featuring a white louvered roof pergola, framed glass balconies, and landscaped planters.",
+        widths: [640, 1024, 1600, 1920],
+        width: 2000,
+        height: 1500,
+      },
+      {
+        src: "/images/projects/modern-house-exterior-evening-architecture",
+        alt: "Evening three-quarter view of a modern house exterior architecture with glowing balcony feature panel, warm facade lighting, and overhanging greenery.",
+        widths: [640, 1024, 1600, 1920],
+        width: 2000,
+        height: 1500,
+      },
+    ],
+  },
+  {
+    id: "arch-r08",
+    discipline: "Architecture",
+    title: "Modern Residential Architecture",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A compact multi-storey urban residence showcasing stacked timber-soffit balconies, bold vertical grey concrete framing, horizontal wood cladding, and sheltered stilt-level parking behind a gated wall.",
+    aspect: "4/3",
+    placeholderLabel: "Modern residential house architecture design",
+    image: {
+      src: "/images/projects/modern-residential-house-architecture-design",
+      alt: "Modern residential house architecture design showing stacked wood-soffit balconies, grey concrete frame, horizontal timber cladding, and stilt parking.",
+      widths: [640, 1024, 1600],
+      width: 1600,
+      height: 2000,
+    },
+  },
+  {
+    id: "arch-r09",
+    discipline: "Architecture",
+    title: "Contemporary Bungalow Design",
+    category: "Residential Architecture",
+    portfolioCategory: "Residential",
+    caption:
+      "A corner bungalow exterior combining layered white and earthy architectural volumes, a shaded pergola balcony, textured stone cladding, and a horizontal wooden accent panel with glass railings.",
+    aspect: "4/3",
+    placeholderLabel: "Contemporary luxury house exterior design",
+    image: {
+      src: "/images/projects/contemporary-luxury-house-exterior-design",
+      alt: "Contemporary luxury house exterior design featuring layered geometric volumes, stone cladding, horizontal timber accent panel, and a glass corner balcony.",
+      widths: [640, 1024, 1600, 1920],
+      width: 2000,
+      height: 1500,
     },
   },
   {
@@ -184,7 +385,6 @@ export const projects: ProjectEntry[] = [
       "A contemporary commercial building design combining retail functionality with a prominent storefront, upper-level glazing, and an inviting entrance.",
     aspect: "4/3",
     placeholderLabel: "Commercial building design showroom exterior",
-    featuredOnHome: true,
     image: {
       src: "/images/projects/commercial-building-design",
       alt: "Modern commercial building design with showroom exterior.",
@@ -413,7 +613,13 @@ export const projects: ProjectEntry[] = [
   },
 ];
 
-export const homeFeaturedProjects = projects.filter((p) => p.featuredOnHome);
+export const homeFeaturedProjects = [
+  ...projects.filter((p) => p.id === "arch-r07" || p.id === "arch-r02"),
+  ...projects.filter((p) => p.discipline === "Interiors" && p.featuredOnHome),
+].sort((a, b) => {
+  const order = ["arch-r07", "arch-r02", "int-06", "int-07"];
+  return order.indexOf(a.id) - order.indexOf(b.id);
+});
 export const architectureProjects = projects.filter(
   (p) => p.discipline === "Architecture" && p.showInGallery !== false
 );
