@@ -611,6 +611,24 @@ export const projects: ProjectEntry[] = [
       height: 2000,
     },
   },
+  {
+    id: "int-15",
+    discipline: "Interiors",
+    title: "Dining Area with Open Staircase",
+    category: "Interiors",
+    portfolioCategory: "Other Interiors",
+    caption:
+      "3D design visualisation of a dining area beside an open timber staircase, with fluted wood wall panelling, a marble-top table and warm accent lighting.",
+    aspect: "4/3",
+    placeholderLabel: "Dining area with open timber staircase",
+    image: {
+      src: "/images/projects/dining-area-open-staircase-interior-design",
+      alt: "3D interior design of a dining area with a marble table, eight upholstered chairs, fluted wood wall panels and an open timber staircase with glass railing",
+      widths: [640, 1024, 1600],
+      width: 1600,
+      height: 900,
+    },
+  },
 ];
 
 export const homeFeaturedProjects = [

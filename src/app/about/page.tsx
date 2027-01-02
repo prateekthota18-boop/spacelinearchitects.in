@@ -258,15 +258,15 @@ export default function AboutPage() {
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
                 <div className="lg:col-span-4 max-w-sm lg:max-w-none">
-                  <div className="relative overflow-hidden aspect-[4/5] bg-[var(--brand-white)] border border-[rgba(43,43,41,0.18)]">
+                  <div className="relative overflow-hidden aspect-[4/5] border border-[rgba(43,43,41,0.18)]">
                     <img
-                      src="/founder.webp"
+                      src="/founder-portrait.webp"
                       alt="Ar. Pranay Popatrao Ghule, Founder and Principal Architect"
-                      width={930}
-                      height={1162}
+                      width={1204}
+                      height={1280}
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-full object-cover object-top"
+                      className="w-full h-full object-cover object-[center_top]"
                     />
                     <span
                       aria-hidden="true"
